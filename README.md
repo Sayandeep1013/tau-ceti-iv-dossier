@@ -21,6 +21,19 @@ python -m http.server 5180            # serve from the repo root, then open http
   - Preview pin and crop placement with `python -I tools/pin-preview.py <file> <out.png> --pins x,y;… --boxes x0,y0,x1,y1;…`.
 - CSS and JS links carry a content hash (`?v=`), so browsers pick up each rebuild.
 
+## Live site and deploy
+
+**Live:** https://sayandeep1013.github.io/tau-ceti-iv-dossier/. GitHub Pages serves the `gh-pages` branch.
+
+```bash
+node tools/deploy.mjs                 # builds dist/ with the /tau-ceti-iv-dossier base path and copies only served assets
+cd dist && git add -A && git commit -m "Deploy" && git push origin gh-pages
+```
+
+- `dist/` is a checkout of the `gh-pages` branch and is ignored on `main`.
+- Local preview is unchanged: plain `node tools/build.mjs` builds root-served pages.
+- **Rebuilds need the masters.** The full-resolution official masters in `assets/official/` are not in the repo; only their manifests and credits are. Pages are rebuilt locally where the masters exist, and the derived `assets/img/` files are committed.
+
 ## Layout
 
 ```
