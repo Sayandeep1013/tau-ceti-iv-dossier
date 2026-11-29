@@ -1,0 +1,84 @@
+<!doctype html>
+<html data-base="/tau-ceti-iv-dossier" lang="en" data-page="briefing">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Briefing // TAU CETI IV</title>
+<meta name="description" content="An unofficial recovered dossier on Tau Ceti IV, the world of Bungie's Marathon.">
+<meta name="color-scheme" content="dark"><link rel="icon" href="/tau-ceti-iv-dossier/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anybody:wdth,wght@50..150,400..700&family=Doto:wght@700&family=Geist+Mono:wght@400;500&family=Geist:wght@400;500&family=Instrument+Serif&family=Share+Tech+Mono&display=swap">
+<link rel="stylesheet" href="/tau-ceti-iv-dossier/assets/css/site.css?v=1vl5cgf">
+<script>(function () {
+  var d = document.documentElement, c = d.classList, W = window;
+  c.add('js');
+  var rm = W.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (rm) c.add('rm');
+  var vt = 'onpagereveal' in W;
+  if (vt) c.add('vt');
+  try { var k = JSON.parse(localStorage.getItem('tc4') || '{}'); if (k.durandal) c.add('durandal'); } catch (e) {}
+  if (d.getAttribute('data-page') === 'briefing' && !rm && W.innerWidth >= 1024) {
+    var seen = null; try { seen = sessionStorage.getItem('coldOpenSeen'); } catch (e) {}
+    if (!seen) c.add('coldopen');
+  }
+  var sameSite = false; try { sameSite = !!document.referrer && new URL(document.referrer).origin === location.origin; } catch (e) {}
+  if (!vt && !rm && sameSite) c.add('veil-on');
+
+  // Section mode (A13): zone↔zone and faction↔faction item pages keep the spine.
+  function sect(u) { try { var m = new URL(u, location.href).pathname.match(/\/(zones|factions)\/[a-z-]+\.html$/); return m ? m[1] : null; } catch (e) { return null; } }
+  function mode(a, b) { var x = sect(a), y = sect(b); return x && x === y ? 'section' : 'full'; }
+  W.addEventListener('pageswap', function (e) {
+    if (!e.viewTransition) return;
+    var to = e.activation && e.activation.entry && e.activation.entry.url;
+    d.setAttribute('data-vt', to ? mode(location.href, to) : 'full');
+  });
+  W.addEventListener('pagereveal', function (e) {
+    if (!e.viewTransition) return;
+    var from = W.navigation && navigation.activation && navigation.activation.from;
+    d.setAttribute('data-vt', from && from.url ? mode(from.url, location.href) : 'full');
+    e.viewTransition.finished.finally(function () { d.removeAttribute('data-vt'); });
+  });
+})();</script>
+<script type="module" src="/tau-ceti-iv-dossier/assets/js/core.js?v=bqxw7y9qklkp1dxvwos"></script>
+</head>
+<body class="">
+<a class="skip" href="#main">Skip to content</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="x3" color-interpolation-filters="sRGB"><feColorMatrix in="SourceGraphic" type="matrix" values="1 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 1 0" result="r"/><feOffset in="r" dx="2" result="ro"/><feColorMatrix in="SourceGraphic" type="matrix" values="0 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 1 0" result="c"/><feOffset in="c" dx="-2" result="co"/><feBlend in="ro" in2="co" mode="screen"/></filter></svg>
+<header class="topbar"><a class="brand" href="/tau-ceti-iv-dossier/"><svg class="tc4" viewBox="0 0 48 48" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M0 0H48V48H0Z M21 19.2H27V48H21Z"/></svg><span class="t">TAU CETI IV<small>RECOVERED DOSSIER // UNOFFICIAL</small></span></a>
+<button class="menu-btn" aria-expanded="false" aria-controls="nav">MENU</button>
+<nav class="nav" id="nav" aria-label="Sections"><a href="/tau-ceti-iv-dossier/story/">STORY</a><a href="/tau-ceti-iv-dossier/zones/">ZONES</a><a href="/tau-ceti-iv-dossier/shells/">SHELLS</a><a href="/tau-ceti-iv-dossier/factions/">FACTIONS</a><a href="/tau-ceti-iv-dossier/ship/">SHIP</a><a href="/tau-ceti-iv-dossier/codex/">CODEX</a></nav>
+<button class="snd" aria-pressed="false" title="Sound (M)">SOUND OFF [M]</button></header>
+<main id="main">
+<section class="chapter co" aria-labelledby="h-br">
+<aside class="spine b" data-cut="2" aria-hidden="true">
+  <div class="meta"><span>TC4-BR-00-000</span><span>CH 01/01</span><span data-rec-out>RECOVERED 00/00</span><span>[OFFICIAL]</span></div>
+  <div class="sname" data-fit data-max="400" data-min="40" data-box="parent" data-share=".66">NO SIGNAL</div>
+  <i class="notch"></i><div class="sfoot"><svg class="tc4" viewBox="0 0 48 48" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M0 0H48V48H0Z M21 19.2H27V48H21Z"/></svg><span class="plus" aria-hidden="true"></span></div></aside>
+<div class="cofield">
+  <h1 id="h-br" class="vh">30,000 colonists. One silence. A recovered dossier on Tau Ceti IV.</h1>
+  <div class="l1" data-cut="1"><span class="typed defl" style="--n:39">FILE TC4-BR-00-001 // RECOVERED DOSSIER</span><span class="typed durl" style="--n:45">“SOMEWHERE IN THE HEAVENS, THEY ARE WAITING.”</span>
+    <span class="att defl">“Accuracy is not guaranteed.” <span class="src">SRC: BUNGIE / MARATHONTHEGAME.COM</span> <span class="b b-OFFICIAL"><span>OFFICIAL</span></span></span>
+    <span class="att durl"><span class="src">SRC: OPENING CUTSCENE (VIA MARATHONWIKI)</span> <span class="b b-COMMUNITY"><span>COMMUNITY</span></span></span></div>
+  <figure class="plate orbit nodes native" data-cut="2" data-rf="CAPTURE: PRESENT ORBIT"><div class="frame"><picture><source type="image/avif" srcset="/tau-ceti-iv-dossier/assets/img/environments-tau-ceti-iv-orbit-reveal-cinematic-640.avif 640w, /tau-ceti-iv-dossier/assets/img/environments-tau-ceti-iv-orbit-reveal-cinematic-960.avif 960w, /tau-ceti-iv-dossier/assets/img/environments-tau-ceti-iv-orbit-reveal-cinematic-1600.avif 1600w" sizes="(min-width:1024px) 26vw, 100vw"><source type="image/webp" srcset="/tau-ceti-iv-dossier/assets/img/environments-tau-ceti-iv-orbit-reveal-cinematic-640.webp 640w, /tau-ceti-iv-dossier/assets/img/environments-tau-ceti-iv-orbit-reveal-cinematic-960.webp 960w, /tau-ceti-iv-dossier/assets/img/environments-tau-ceti-iv-orbit-reveal-cinematic-1600.webp 1600w" sizes="(min-width:1024px) 26vw, 100vw"><img src="/tau-ceti-iv-dossier/assets/img/environments-tau-ceti-iv-orbit-reveal-cinematic-960.webp" width="3840" height="1920" alt="Tau Ceti IV from orbit, ringed by debris and a wrecked satellite." fetchpriority="high"></picture></div>
+    <figcaption><span class="pn">CAPTURE: PRESENT ORBIT</span><span>IMG: Bungie (official press kit, press.bungie.com)</span></figcaption></figure>
+  <p class="big" data-cut="3" data-fit data-max="141" data-min="33" data-lines="2" aria-hidden="true"><span>30,000</span><span>COLONISTS.</span></p>
+  <p class="silence" data-cut="4" aria-hidden="true">ONE SILENCE.</p>
+  <div class="go" data-cut="5"><a class="btn btn-commit" href="/tau-ceti-iv-dossier/story/">OPEN DOSSIER</a><span class="micro">BEGINS AT ACT 1 // ARRIVAL</span></div>
+</div></section>
+<section class="co-quote"><div class="inner"><div></div><div class="q">
+  <blockquote class="quote" style="font-size:clamp(20px,1.8vw,28px);max-width:40ch">“The UESC Marathon ship left Mars for the Tau Ceti solar system in 2472. It arrived 300 years later. Then… silence.”</blockquote>
+  <p class="src">SRC: BUNGIE / CRYO ARCHIVE OVERVIEW</p><span class="b b-OFFICIAL"><span>OFFICIAL</span></span></div></div></section>
+<section class="wrap sec" aria-label="The case in four acts">
+  <div class="sec-h"><h2>CONTACT SHEET // FOUR ACTS</h2><span class="micro">TC4-BR-00-002</span></div>
+  <div class="mosaic" style="grid-template-columns:4fr 2fr 3fr 3fr">
+  <figure class="plate nodes" data-rec="p01" data-rf="PLATE 01" data-pn="01"><div class="frame x2" style="aspect-ratio:3/4"><picture><source type="image/avif" srcset="/tau-ceti-iv-dossier/assets/img/factions-ref-site-uesc-landscape-640.avif 640w, /tau-ceti-iv-dossier/assets/img/factions-ref-site-uesc-landscape-960.avif 960w, /tau-ceti-iv-dossier/assets/img/factions-ref-site-uesc-landscape-1600.avif 1600w, /tau-ceti-iv-dossier/assets/img/factions-ref-site-uesc-landscape-2560.avif 2560w" sizes="(min-width:1024px) 33vw, 100vw"><source type="image/webp" srcset="/tau-ceti-iv-dossier/assets/img/factions-ref-site-uesc-landscape-640.webp 640w, /tau-ceti-iv-dossier/assets/img/factions-ref-site-uesc-landscape-960.webp 960w, /tau-ceti-iv-dossier/assets/img/factions-ref-site-uesc-landscape-1600.webp 1600w, /tau-ceti-iv-dossier/assets/img/factions-ref-site-uesc-landscape-2560.webp 2560w" sizes="(min-width:1024px) 33vw, 100vw"><img src="/tau-ceti-iv-dossier/assets/img/factions-ref-site-uesc-landscape-960.webp" width="6666" height="3273" alt="UESC colony at night: deep-blue hull with white &quot;UESC&quot; wordmark, yellow industrial towers, violet moon with a satellite" loading="lazy" decoding="async"></picture></div><figcaption><span class="pn">PLATE 01</span><span>ACT 1 // ARRIVAL</span><span></span><span>IMG: Bungie (marathonthegame.com)</span></figcaption></figure><figure class="plate nodes" data-rec="p02" data-rf="PLATE 02" data-pn="02"><div class="frame x2" style="aspect-ratio:3/4"><picture><source type="image/avif" srcset="/tau-ceti-iv-dossier/assets/img/environments-ref-artblast-markham-dire-marsh-640.avif 640w, /tau-ceti-iv-dossier/assets/img/environments-ref-artblast-markham-dire-marsh-960.avif 960w, /tau-ceti-iv-dossier/assets/img/environments-ref-artblast-markham-dire-marsh-1600.avif 1600w" sizes="(min-width:1024px) 33vw, 100vw"><source type="image/webp" srcset="/tau-ceti-iv-dossier/assets/img/environments-ref-artblast-markham-dire-marsh-640.webp 640w, /tau-ceti-iv-dossier/assets/img/environments-ref-artblast-markham-dire-marsh-960.webp 960w, /tau-ceti-iv-dossier/assets/img/environments-ref-artblast-markham-dire-marsh-1600.webp 1600w" sizes="(min-width:1024px) 33vw, 100vw"><img src="/tau-ceti-iv-dossier/assets/img/environments-ref-artblast-markham-dire-marsh-960.webp" width="1920" height="1015" alt="Aerial Dire Marsh: NuCal complexes with lime and cobalt numbered blocks and red pressure spheres among trees" loading="lazy" decoding="async"></picture></div><figcaption><span class="pn">PLATE 02</span><span>ACT 2 // THE FALL</span><span></span><span>IMG: Bungie / Josh Markham via ArtStation Art Blast</span></figcaption></figure><figure class="plate nodes" data-rec="p03" data-rf="PLATE 03" data-pn="03"><div class="frame x2" style="aspect-ratio:3/4"><picture><source type="image/avif" srcset="/tau-ceti-iv-dossier/assets/img/runners-ref-site-death-dealers-640.avif 640w, /tau-ceti-iv-dossier/assets/img/runners-ref-site-death-dealers-960.avif 960w, /tau-ceti-iv-dossier/assets/img/runners-ref-site-death-dealers-1600.avif 1600w, /tau-ceti-iv-dossier/assets/img/runners-ref-site-death-dealers-2560.avif 2560w" sizes="(min-width:1024px) 33vw, 100vw"><source type="image/webp" srcset="/tau-ceti-iv-dossier/assets/img/runners-ref-site-death-dealers-640.webp 640w, /tau-ceti-iv-dossier/assets/img/runners-ref-site-death-dealers-960.webp 960w, /tau-ceti-iv-dossier/assets/img/runners-ref-site-death-dealers-1600.webp 1600w, /tau-ceti-iv-dossier/assets/img/runners-ref-site-death-dealers-2560.webp 2560w" sizes="(min-width:1024px) 33vw, 100vw"><img src="/tau-ceti-iv-dossier/assets/img/runners-ref-site-death-dealers-960.webp" width="5760" height="3240" alt="&quot;Death Dealers&quot;: squad wading through a sunlit Dire Marsh (5760x3240 master)" loading="lazy" decoding="async"></picture></div><figcaption><span class="pn">PLATE 03</span><span>ACT 3 // THE GOLD RUSH</span><span></span><span>IMG: Bungie (marathonthegame.com)</span></figcaption></figure><figure class="plate nodes" data-rec="p04" data-rf="PLATE 04" data-pn="04"><div class="frame x2" style="aspect-ratio:3/4"><picture><source type="image/avif" srcset="/tau-ceti-iv-dossier/assets/img/keyart-s2-nightfall-keyart-16x9-640.avif 640w, /tau-ceti-iv-dossier/assets/img/keyart-s2-nightfall-keyart-16x9-960.avif 960w, /tau-ceti-iv-dossier/assets/img/keyart-s2-nightfall-keyart-16x9-1600.avif 1600w, /tau-ceti-iv-dossier/assets/img/keyart-s2-nightfall-keyart-16x9-2560.avif 2560w" sizes="(min-width:1024px) 33vw, 100vw"><source type="image/webp" srcset="/tau-ceti-iv-dossier/assets/img/keyart-s2-nightfall-keyart-16x9-640.webp 640w, /tau-ceti-iv-dossier/assets/img/keyart-s2-nightfall-keyart-16x9-960.webp 960w, /tau-ceti-iv-dossier/assets/img/keyart-s2-nightfall-keyart-16x9-1600.webp 1600w, /tau-ceti-iv-dossier/assets/img/keyart-s2-nightfall-keyart-16x9-2560.webp 2560w" sizes="(min-width:1024px) 33vw, 100vw"><img src="/tau-ceti-iv-dossier/assets/img/keyart-s2-nightfall-keyart-16x9-960.webp" width="3840" height="2160" alt="Season 2 &quot;Nightfall&quot; key art, textless. The Sentinel shell (red pixel-mask helmet, white chest plate) fires with a blue muzzle flash in a red/blue night scene." loading="lazy" decoding="async"></picture></div><figcaption><span class="pn">PLATE 04</span><span>ACT 4 // ONGOING</span><span></span><span>IMG: Bungie (official press kit, press.bungie.com)</span></figcaption></figure></div>
+  <nav class="entry" aria-label="Files"><a href="/tau-ceti-iv-dossier/story/"><span class="micro">ACTS 1–4</span><b>STORY</b></a><a href="/tau-ceti-iv-dossier/zones/"><span class="micro">4 SURVEYED</span><b>ZONES</b></a><a href="/tau-ceti-iv-dossier/shells/"><span class="micro">9 ON FILE</span><b>SHELLS</b></a><a href="/tau-ceti-iv-dossier/factions/"><span class="micro">7 PARTIES</span><b>FACTIONS</b></a><a href="/tau-ceti-iv-dossier/ship/"><span class="micro">UESC MARATHON</span><b>SHIP</b></a><a href="/tau-ceti-iv-dossier/codex/"><span class="micro">52 ENTRIES</span><b>CODEX</b></a></nav>
+</section>
+</main>
+<footer class="foot"><div class="grid12">
+<div class="disc"><p><strong>Unofficial fan site.</strong> Not affiliated with, endorsed, sponsored, or approved by Bungie, Inc. Bungie, Marathon, and the Marathon logo are trademarks or registered trademarks of Bungie, Inc. in the United States and other countries. Game images, footage, and lore excerpts © Bungie, Inc., used for non-commercial fan purposes. This site does not accept donations or advertising. Rights holders may request removal: see <a href="/tau-ceti-iv-dossier/about/#removal">About // Removal</a>.</p></div>
+<div class="map"><a href="/tau-ceti-iv-dossier/">Briefing</a><a href="/tau-ceti-iv-dossier/story/">Story</a><a href="/tau-ceti-iv-dossier/zones/">Zones</a><a href="/tau-ceti-iv-dossier/shells/">Shells</a><a href="/tau-ceti-iv-dossier/factions/">Factions</a><a href="/tau-ceti-iv-dossier/ship/">Ship</a><a href="/tau-ceti-iv-dossier/codex/">Codex</a><a href="/tau-ceti-iv-dossier/about/">Sources</a><a href="https://www.marathonthegame.com/" rel="noopener">marathonthegame.com ↗</a></div>
+<div class="ep"></div>
+<div class="keys"><span><b class="kb">/</b>SEARCH</span><span><b class="kb">←</b><b class="kb">→</b>PREVIOUS / NEXT FILE</span><span><b class="kb">D</b>DECRYPT</span><span><b class="kb">M</b>SOUND</span><span><b class="kb">ESC</b>SKIP</span></div>
+</div></footer>
+<div class="handshake" aria-hidden="true"></div><div class="veil-page" aria-hidden="true"></div>
+</body></html>
