@@ -1,0 +1,4846 @@
+[
+  {
+    "file": "keyart/deluxe-edition-keyart-ps.jpg",
+    "category": "keyart",
+    "depicts": "Deluxe Edition store key art. A vertical lime MARATHON DELUXE_EDITION band and a dark runner with a yellow eye in a red, cross-marked room.",
+    "source_url": "https://image.api.playstation.com/vulcan/ap/rnd/202604/1317/9813ee08fbd723a4464d964909f6105e71ce89744c64ae57.jpg",
+    "page_url": "https://www.playstation.com/en-us/games/marathon/",
+    "width": 3840,
+    "height": 2160,
+    "credit": "Bungie (PlayStation Store / playstation.com media)",
+    "palette": [
+      {
+        "hex": "#1E0101",
+        "pct": 17.4
+      },
+      {
+        "hex": "#390101",
+        "pct": 16.0
+      },
+      {
+        "hex": "#350302",
+        "pct": 15.9
+      },
+      {
+        "hex": "#000000",
+        "pct": 12.3
+      },
+      {
+        "hex": "#660704",
+        "pct": 11.9
+      },
+      {
+        "hex": "#650302",
+        "pct": 10.4
+      },
+      {
+        "hex": "#0D0000",
+        "pct": 9.3
+      },
+      {
+        "hex": "#726D09",
+        "pct": 6.9
+      }
+    ],
+    "hue_mix": {
+      "red": 63.9,
+      "near-black": 24.9,
+      "lime/acid": 10.6,
+      "orange": 0.4,
+      "yellow": 0.2
+    }
+  },
+  {
+    "file": "keyart/deluxe-edition-showcase-steam.jpg",
+    "category": "keyart",
+    "depicts": "Deluxe Edition showcase panel (Steam description art): lime MARATHON DELUXE_EDITION type, a squad of runners in green light, weapon skins, and charms on a white/blue field.",
+    "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3065800/extras_big/445b899ded3089455e5fd5ddd24d6115.avif",
+    "page_url": "https://store.steampowered.com/app/3065800/Marathon/",
+    "width": 3840,
+    "height": 2160,
+    "credit": "Bungie (Steam store media)",
+    "notes": "converted from AVIF to JPG (q92)",
+    "palette": [
+      {
+        "hex": "#111A1E",
+        "pct": 17.7
+      },
+      {
+        "hex": "#1C444C",
+        "pct": 14.9
+      },
+      {
+        "hex": "#1BBA54",
+        "pct": 14.0
+      },
+      {
+        "hex": "#040405",
+        "pct": 12.0
+      },
+      {
+        "hex": "#1B2937",
+        "pct": 11.2
+      },
+      {
+        "hex": "#A5CAA5",
+        "pct": 11.1
+      },
+      {
+        "hex": "#296859",
+        "pct": 11.1
+      },
+      {
+        "hex": "#141E28",
+        "pct": 8.1
+      }
+    ],
+    "hue_mix": {
+      "teal/cyan": 30.9,
+      "near-black": 21.5,
+      "blue/cobalt": 18.9,
+      "green": 15.2,
+      "lime/acid": 6.2,
+      "grey/neutral": 4.7,
+      "near-white": 2.5,
+      "red": 0.1,
+      "violet": 0.0
+    }
+  },
+  {
+    "file": "keyart/reveal-keyart-16x9.jpg",
+    "category": "keyart",
+    "depicts": "Gameplay Reveal key art from April 2025, 4000px. A lime vertical MARATHON band, a red-masked runner, Thief and Triage-style faces, and armoured shells on bleached white and blue.",
+    "source_url": "https://press.bungie.com/blob/Bungie/2025/04/121826-226d78c8/mrthn_KeyArt-Reveal16x9.jpg",
+    "page_url": "https://press.bungie.com/Marathon-Gameplay-Reveal-Press-Kit",
+    "width": 4000,
+    "height": 2250,
+    "credit": "Bungie (official press kit, press.bungie.com)",
+    "palette": [
+      {
+        "hex": "#050C0C",
+        "pct": 17.5
+      },
+      {
+        "hex": "#D2EFDA",
+        "pct": 17.2
+      },
+      {
+        "hex": "#C9FE30",
+        "pct": 16.8
+      },
+      {
+        "hex": "#6A7072",
+        "pct": 13.2
+      },
+      {
+        "hex": "#2A619E",
+        "pct": 9.4
+      },
+      {
+        "hex": "#212052",
+        "pct": 9.2
+      },
+      {
+        "hex": "#74BCAF",
+        "pct": 9.1
+      },
+      {
+        "hex": "#AFDCAC",
+        "pct": 7.7
+      }
+    ],
+    "hue_mix": {
+      "lime/acid": 25.7,
+      "teal/cyan": 24.1,
+      "blue/cobalt": 19.7,
+      "near-white": 11.0,
+      "near-black": 6.5,
+      "green": 5.2,
+      "grey/neutral": 3.3,
+      "red": 2.9,
+      "magenta/pink": 1.0,
+      "violet": 0.7
+    }
+  },
+  {
+    "file": "keyart/s2-nightfall-keyart-16x9.jpg",
+    "category": "keyart",
+    "depicts": "Season 2 \"Nightfall\" key art, textless. The Sentinel shell (red pixel-mask helmet, white chest plate) fires with a blue muzzle flash in a red/blue night scene.",
+    "source_url": "https://press.bungie.com/blob/Bungie/2026/05/271525-a03abe5c/S2_KeyArt_16x9_4K.png",
+    "page_url": "https://press.bungie.com/Marathon-Season-2-launch-press-kit",
+    "width": 3840,
+    "height": 2160,
+    "credit": "Bungie (official press kit, press.bungie.com)",
+    "notes": "converted from PNG to JPG (q92)",
+    "palette": [
+      {
+        "hex": "#141F45",
+        "pct": 15.9
+      },
+      {
+        "hex": "#09080E",
+        "pct": 15.2
+      },
+      {
+        "hex": "#0A0F27",
+        "pct": 12.3
+      },
+      {
+        "hex": "#491F31",
+        "pct": 12.2
+      },
+      {
+        "hex": "#160D1A",
+        "pct": 12.0
+      },
+      {
+        "hex": "#2B101D",
+        "pct": 11.9
+      },
+      {
+        "hex": "#493C61",
+        "pct": 10.3
+      },
+      {
+        "hex": "#9A8C9B",
+        "pct": 10.2
+      }
+    ],
+    "hue_mix": {
+      "blue/cobalt": 37.2,
+      "near-black": 22.4,
+      "red": 17.7,
+      "magenta/pink": 8.0,
+      "violet": 7.8,
+      "orange": 2.3,
+      "grey/neutral": 2.0,
+      "near-white": 1.6,
+      "lime/acid": 0.7,
+      "green": 0.3,
+      "yellow": 0.0,
+      "teal/cyan": 0.0
+    }
+  },
+  {
+    "file": "keyart/standard-keyart-16x9.jpg",
+    "category": "keyart",
+    "depicts": "Launch standard-edition key art (16:9). A vertical lime MARATHON wordmark band on black sits beside a collage: a red-lit runner, a pale Thief face close-up, a blue-armoured runner and a lime/yellow flare.",
+    "source_url": "https://press.bungie.com/blob/Bungie/2025/12/151705-eca3bb8f/Marathon_Standard_Keyart_16x9_EN.jpg",
+    "page_url": "https://press.bungie.com/Marathon-December-2025-Press-Kit",
+    "width": 3840,
+    "height": 2160,
+    "credit": "Bungie (official press kit, press.bungie.com)",
+    "palette": [
+      {
+        "hex": "#330201",
+        "pct": 17.6
+      },
+      {
+        "hex": "#000000",
+        "pct": 14.4
+      },
+      {
+        "hex": "#150000",
+        "pct": 13.6
+      },
+      {
+        "hex": "#6C130E",
+        "pct": 12.4
+      },
+      {
+        "hex": "#630301",
+        "pct": 12.0
+      },
+      {
+        "hex": "#474D68",
+        "pct": 11.3
+      },
+      {
+        "hex": "#AAC154",
+        "pct": 10.3
+      },
+      {
+        "hex": "#1B172F",
+        "pct": 8.4
+      }
+    ],
+    "hue_mix": {
+      "red": 42.2,
+      "near-black": 21.6,
+      "blue/cobalt": 16.9,
+      "lime/acid": 9.1,
+      "orange": 3.4,
+      "yellow": 2.6,
+      "magenta/pink": 1.8,
+      "violet": 1.0,
+      "grey/neutral": 1.0,
+      "green": 0.2,
+      "teal/cyan": 0.1
+    }
+  },
+  {
+    "file": "keyart/standard-keyart-9x16.jpg",
+    "category": "keyart",
+    "depicts": "Standard-edition key art in portrait 9:16 with a horizontal MARATHON wordmark. Same collage as the 16:9 version.",
+    "source_url": "https://press.bungie.com/blob/Bungie/2025/12/151705-eca3bb8f/Marathon_Standard_Keyart_9x16_EN.jpg",
+    "page_url": "https://press.bungie.com/Marathon-December-2025-Press-Kit",
+    "width": 2160,
+    "height": 3840,
+    "credit": "Bungie (official press kit, press.bungie.com)",
+    "palette": [
+      {
+        "hex": "#470301",
+        "pct": 18.7
+      },
+      {
+        "hex": "#300202",
+        "pct": 16.0
+      },
+      {
+        "hex": "#050102",
+        "pct": 14.7
+      },
+      {
+        "hex": "#C7ED2D",
+        "pct": 13.8
+      },
+      {
+        "hex": "#790501",
+        "pct": 11.5
+      },
+      {
+        "hex": "#5D7882",
+        "pct": 10.8
+      },
+      {
+        "hex": "#142146",
+        "pct": 8.1
+      },
+      {
+        "hex": "#591A15",
+        "pct": 6.3
+      }
+    ],
+    "hue_mix": {
+      "red": 48.5,
+      "blue/cobalt": 17.6,
+      "lime/acid": 15.5,
+      "near-black": 9.2,
+      "yellow": 4.8,
+      "orange": 1.5,
+      "grey/neutral": 1.0,
+      "violet": 0.9,
+      "green": 0.6,
+      "magenta/pink": 0.3,
+      "teal/cyan": 0.1,
+      "near-white": 0.0
+    }
+  },
+  {
+    "file": "keyart/steam-library-hero.jpg",
+    "category": "keyart",
+    "depicts": "Steam library hero, 3840x1240. Pale sun-bleached white key art: Thief (white hood), a red-visor runner and a lime-striped shell, with no logo.",
+    "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3065800/library_hero_2x.jpg",
+    "page_url": "https://store.steampowered.com/app/3065800/Marathon/",
+    "width": 3840,
+    "height": 1240,
+    "credit": "Bungie (Steam store media)",
+    "palette": [
+      {
+        "hex": "#D7EFEF",
+        "pct": 26.4
+      },
+      {
+        "hex": "#3A6761",
+        "pct": 20.5
+      },
+      {
+        "hex": "#7FBB9F",
+        "pct": 15.1
+      },
+      {
+        "hex": "#A8D1D1",
+        "pct": 13.6
+      },
+      {
+        "hex": "#C8E9DB",
+        "pct": 9.7
+      },
+      {
+        "hex": "#E2F7FB",
+        "pct": 6.2
+      },
+      {
+        "hex": "#D9EDF4",
+        "pct": 4.7
+      },
+      {
+        "hex": "#DBFCBB",
+        "pct": 3.9
+      }
+    ],
+    "hue_mix": {
+      "near-white": 43.9,
+      "teal/cyan": 33.0,
+      "green": 10.9,
+      "blue/cobalt": 9.0,
+      "grey/neutral": 1.4,
+      "lime/acid": 1.0,
+      "red": 0.7
+    }
+  },
+  {
+    "file": "keyart/symbiosis-keyart-16x9.jpg",
+    "category": "keyart",
+    "depicts": "\"Symbiosis\" update key art (Nov 2026). Runners in a magenta/violet overgrown alien marsh, with an alien creature and pink haze.",
+    "source_url": "https://press.bungie.com/blob/Bungie/2026/11/092217-f4ba7b89/Marathon_Symbiosis_Key-Art_Crops_3840x2160.jpg",
+    "page_url": "https://press.bungie.com/Marathon-Symbiosis-press-kit",
+    "width": 3840,
+    "height": 2160,
+    "credit": "Bungie (official press kit, press.bungie.com)",
+    "palette": [
+      {
+        "hex": "#170C2A",
+        "pct": 14.5
+      },
+      {
+        "hex": "#F4C5E4",
+        "pct": 13.8
+      },
+      {
+        "hex": "#5F438B",
+        "pct": 13.6
+      },
+      {
+        "hex": "#A94B96",
+        "pct": 12.6
+      },
+      {
+        "hex": "#462254",
+        "pct": 12.3
+      },
+      {
+        "hex": "#6F2D67",
+        "pct": 12.0
+      },
+      {
+        "hex": "#C17CC4",
+        "pct": 10.7
+      },
+      {
+        "hex": "#24163B",
+        "pct": 10.4
+      }
+    ],
+    "hue_mix": {
+      "magenta/pink": 50.7,
+      "violet": 27.6,
+      "blue/cobalt": 14.0,
+      "red": 4.4,
+      "near-white": 3.2,
+      "teal/cyan": 0.1,
+      "grey/neutral": 0.0
+    }
+  },
+  {
+    "file": "runners/assassin-runner-blog-02.jpg",
+    "category": "runners",
+    "depicts": "Assassin shell (identified visually) half-hidden in magenta smoke/stealth inside a dark red-violet interior.",
+    "source_url": "https://press.bungie.com/blob/Bungie/2026/01/151553-71e47013/2026_Marathon_Runner_Blog_Press_Kit_Large_002.jpg",
+    "page_url": "https://press.bungie.com/Runner-Shell-Dev-Insight-press-kit",
+    "width": 3840,
+    "height": 2160,
+    "credit": "Bungie (official press kit, press.bungie.com)",
+    "palette": [
+      {
+        "hex": "#2E021A",
+        "pct": 18.4
+      },
+      {
+        "hex": "#4A0730",
+        "pct": 15.5
+      },
+      {
+        "hex": "#610A42",
+        "pct": 13.3
+      },
+      {
+        "hex": "#6C0E48",
+        "pct": 12.8
+      },
+      {
+        "hex": "#1C010F",
+        "pct": 12.3
+      },
+      {
+        "hex": "#220216",
+        "pct": 11.4
+      },
+      {
+        "hex": "#3D0628",
+        "pct": 8.8
+      },
+      {
+        "hex": "#380220",
+        "pct": 7.4
+      }
+    ],
+    "hue_mix": {
+      "magenta/pink": 73.9,
+      "red": 14.4,
+      "near-black": 11.8
+    }
+  },
+  {
+    "file": "runners/bishop-cinematic-yt.jpg",
+    "category": "runners",
+    "depicts": "Thumbnail of the \"Bishop Shell Cinematic\": the Bishop shell (newest shell, red/white angular armour with a glowing head) on pale grey, with a lime MARATHON BISHOP block.",
+    "source_url": "https://i.ytimg.com/vi/HPpil08YIRc/maxresdefault.jpg",
+    "page_url": "https://www.youtube.com/watch?v=HPpil08YIRc",
+    "width": 1280,
+    "height": 720,
+    "credit": "Bungie (official Marathon YouTube channel thumbnail)",
+    "palette": [
+      {
+        "hex": "#B4B490",
+        "pct": 16.8
+      },
+      {
+        "hex": "#656A52",
+        "pct": 13.4
+      },
+      {
+        "hex": "#8E9371",
+        "pct": 13.3
+      },
+      {
+        "hex": "#847E69",
+        "pct": 13.1
+      },
+      {
+        "hex": "#A4A285",
+        "pct": 12.9
+      },
+      {
+        "hex": "#2B282A",
+        "pct": 12.8
+      },
+      {
+        "hex": "#5D4742",
+        "pct": 10.3
+      },
+      {
+        "hex": "#C8D783",
+        "pct": 7.4
+      }
+    ],
+    "hue_mix": {
+      "yellow": 39.8,
+      "grey/neutral": 24.6,
+      "lime/acid": 13.2,
+      "orange": 9.5,
+      "red": 3.6,
+      "blue/cobalt": 3.2,
+      "violet": 2.0,
+      "near-white": 1.7,
+      "magenta/pink": 1.3,
+      "teal/cyan": 0.4,
+      "green": 0.3,
+      "near-black": 0.3
+    }
+  },
+  {
+    "file": "runners/destroyer-ranked-skin-01.jpg",
+    "category": "runners",
+    "depicts": "Destroyer in the Season 1 Ranked reward skin: white armour, a cyan visor and blue glowing hands, firing an SMG in a dark red interior.",
+    "source_url": "https://press.bungie.com/blob/Bungie/2026/05/181814-c7946d0e/MAR_S1_Ranked_Rewards_Destroyer_V1_3840x2160.jpg",
+    "page_url": "https://press.bungie.com/Marathon-Season-1-Ranked-Rewards-59069",
+    "width": 3840,
+    "height": 2160,
+    "credit": "Bungie (official press kit, press.bungie.com)",
+    "palette": [
+      {
+        "hex": "#06030A",
+        "pct": 16.2
+      },
+      {
+        "hex": "#1B0B1C",
+        "pct": 16.0
+      },
+      {
+        "hex": "#C1D5E4",
+        "pct": 14.0
+      },
+      {
+        "hex": "#261D33",
+        "pct": 12.5
+      },
+      {
+        "hex": "#4E3B56",
+        "pct": 12.4
+      },
+      {
+        "hex": "#440310",
+        "pct": 10.7
+      },
+      {
+        "hex": "#9590B6",
+        "pct": 10.5
+      },
+      {
+        "hex": "#0B061F",
+        "pct": 7.7
+      }
+    ],
+    "hue_mix": {
+      "near-black": 26.1,
+      "violet": 19.7,
+      "red": 16.6,
+      "grey/neutral": 10.9,
+      "magenta/pink": 8.7,
+      "blue/cobalt": 8.3,
+      "near-white": 7.1,
+      "teal/cyan": 2.5
+    }
+  },
+  {
+    "file": "runners/destroyer-runner-blog-01.jpg",
+    "category": "runners",
+    "depicts": "Destroyer shell in its default orange-red Mjolnir-style armour, thrusters firing mid-air as it shoots over a colony rooftop. Same shot as the \"Developer Insights: Runner Shells\" video thumbnail.",
+    "source_url": "https://press.bungie.com/blob/Bungie/2026/01/151553-71e47013/2026_Marathon_Runner_Blog_Press_Kit_Large_003.jpg",
+    "page_url": "https://press.bungie.com/Runner-Shell-Dev-Insight-press-kit",
+    "width": 3840,
+    "height": 2160,
+    "credit": "Bungie (official press kit, press.bungie.com)",
+    "palette": [
+      {
+        "hex": "#1C232F",
+        "pct": 20.2
+      },
+      {
+        "hex": "#47110A",
+        "pct": 13.2
+      },
+      {
+        "hex": "#4B3F3A",
+        "pct": 13.2
+      },
+      {
+        "hex": "#181619",
+        "pct": 12.5
+      },
+      {
+        "hex": "#0D0E12",
+        "pct": 12.5
+      },
+      {
+        "hex": "#060608",
+        "pct": 12.1
+      },
+      {
+        "hex": "#877462",
+        "pct": 10.4
+      },
+      {
+        "hex": "#362A29",
+        "pct": 5.9
+      }
+    ],
+    "hue_mix": {
+      "near-black": 29.2,
+      "blue/cobalt": 27.4,
+      "red": 14.2,
+      "grey/neutral": 13.8,
+      "orange": 13.2,
+      "yellow": 0.7,
+      "near-white": 0.6,
+      "green": 0.4,
+      "magenta/pink": 0.2,
+      "violet": 0.1,
+      "lime/acid": 0.1,
+      "teal/cyan": 0.1
+    }
+  },
+  {
+    "file": "runners/destroyer-symbiosis-art.jpg",
+    "category": "runners",
+    "depicts": "Symbiosis Destroyer art: Destroyer in a violet/red armour set with a glowing dot-matrix chest panel, against a pink-lilac haze.",
+    "source_url": "https://press.bungie.com/blob/Bungie/2026/11/092216-ac935a18/Marathon_Symbiosis_Destroyer_Art_FULL_3840x2160.jpg",
+    "page_url": "https://press.bungie.com/Marathon-Symbiosis-press-kit",
+    "width": 3840,
+    "height": 2160,
+    "credit": "Bungie (official press kit, press.bungie.com)",
+    "palette": [
+      {
+        "hex": "#330F2A",
+        "pct": 14.4
+      },
+      {
+        "hex": "#EDD7E8",
+        "pct": 14.1
+      },
+      {
+        "hex": "#DCC3DE",
+        "pct": 13.4
+      },
+      {
+        "hex": "#7C4886",
+        "pct": 13.4
+      },
+      {
+        "hex": "#9871AC",
+        "pct": 12.5
+      },
+      {
+        "hex": "#3F2553",
+        "pct": 11.6
+      },
+      {
+        "hex": "#622554",
+        "pct": 10.5
+      },
+      {
+        "hex": "#C69BC6",
+        "pct": 10.1
+      }
+    ],
+    "hue_mix": {
+      "magenta/pink": 38.6,
+      "near-white": 23.9,
+      "violet": 21.5,
+      "red": 7.3,
+      "blue/cobalt": 4.7,
+      "grey/neutral": 3.6,
+      "near-black": 0.3
+    }
+  },
+  {
+    "file": "runners/midnight-decay-cosmetics-composite.jpg",
+    "category": "runners",
+    "depicts": "Pre-order \"Midnight Decay\" cosmetics composite: three shells in black chrome with cobalt-blue and acid-green splatter liveries on white.",
+    "source_url": "https://press.bungie.com/blob/Bungie/2026/01/190434-1c8b1f72/Marathon_Midnight_Decay_Composite.jpg",
+    "page_url": "https://press.bungie.com/Marathon-pre-order-press-kit",
+    "width": 2560,
+    "height": 1136,
+    "credit": "Bungie (official press kit, press.bungie.com)",
+    "palette": [
+      {
+        "hex": "#ADBCCD",
+        "pct": 14.4
+      },
+      {
+        "hex": "#232532",
+        "pct": 14.2
+      },
+      {
+        "hex": "#515764",
+        "pct": 13.1
+      },
+      {
+        "hex": "#B3CDD0",
+        "pct": 12.8
+      },
+      {
+        "hex": "#DCE3ED",
+        "pct": 12.4
+      },
+      {
+        "hex": "#323C54",
+        "pct": 11.9
+      },
+      {
+        "hex": "#111428",
+        "pct": 11.6
+      },
+      {
+        "hex": "#7E8F98",
+        "pct": 9.6
+      }
+    ],
+    "hue_mix": {
+      "grey/neutral": 42.5,
+      "blue/cobalt": 27.9,
+      "near-white": 19.3,
+      "near-black": 5.0,
+      "green": 2.7,
+      "teal/cyan": 2.2,
+      "red": 0.2,
+      "orange": 0.1,
+      "yellow": 0.1,
+      "lime/acid": 0.1
+    }
+  },
+  {
+    "file": "runners/recon-cinematic-yt.jpg",
+    "category": "runners",
+    "depicts": "Thumbnail of the \"Recon Shell Cinematic\": Recon helmet silhouette with a red visor line on hot red-pink, lime MARATHON RECON type.",
+    "source_url": "https://i.ytimg.com/vi/6q2A6PLiNMs/maxresdefault.jpg",
+    "page_url": "https://www.youtube.com/watch?v=6q2A6PLiNMs",
+    "width": 1280,
+    "height": 720,
+    "credit": "Bungie (official Marathon YouTube channel thumbnail)",
+    "palette": [
+      {
+        "hex": "#080208",
+        "pct": 20.5
+      },
+      {
+        "hex": "#B50532",
+        "pct": 20.2
+      },
+      {
+        "hex": "#0D030A",
+        "pct": 15.2
+      },
+      {
+        "hex": "#C2143C",
+        "pct": 12.5
+      },
+      {
+        "hex": "#4F0418",
+        "pct": 11.6
+      },
+      {
+        "hex": "#8B0225",
+        "pct": 8.8
+      },
+      {
+        "hex": "#B59843",
+        "pct": 7.4
+      },
+      {
+        "hex": "#810323",
+        "pct": 3.8
+      }
+    ],
+    "hue_mix": {
+      "red": 60.6,
+      "near-black": 30.9,
+      "lime/acid": 3.2,
+      "orange": 2.8,
+      "yellow": 2.4,
+      "near-white": 0.0
+    }
+  },
+  {
+    "file": "runners/recon-runner-blog-06.jpg",
+    "category": "runners",
+    "depicts": "Likely Recon: a lime-helmeted runner in a teal ruined lab, with red tracking/ping squares on the floor (identified visually).",
+    "source_url": "https://press.bungie.com/blob/Bungie/2026/01/151553-71e47013/2026_Marathon_Runner_Blog_Press_Kit_Large_007.jpg",
+    "page_url": "https://press.bungie.com/Runner-Shell-Dev-Insight-press-kit",
+    "width": 3840,
+    "height": 2160,
+    "credit": "Bungie (official press kit, press.bungie.com)",
+    "palette": [
+      {
+        "hex": "#1F524D",
+        "pct": 15.0
+      },
+      {
+        "hex": "#3A7670",
+        "pct": 14.2
+      },
+      {
+        "hex": "#06120F",
+        "pct": 14.1
+      },
+      {
+        "hex": "#030605",
+        "pct": 12.8
+      },
+      {
+        "hex": "#2F5B54",
+        "pct": 12.1
+      },
+      {
+        "hex": "#62A399",
+        "pct": 11.5
+      },
+      {
+        "hex": "#102B23",
+        "pct": 10.5
+      },
+      {
+        "hex": "#233825",
+        "pct": 9.9
+      }
+    ],
+    "hue_mix": {
+      "teal/cyan": 61.6,
+      "near-black": 26.0,
+      "green": 8.0,
+      "lime/acid": 1.0,
+      "red": 1.0,
+      "grey/neutral": 1.0,
+      "orange": 0.7,
+      "yellow": 0.5,
+      "blue/cobalt": 0.1,
+      "near-white": 0.0
+    }
+  },
+  {
+    "file": "runners/rook-runner-blog-07.jpg",
+    "category": "runners",
+    "depicts": "Likely Rook: a black-and-acid-yellow armoured scavenger with a clear dome helmet sitting on a heap of looted blue cases under a UESC sign (identified visually).",
+    "source_url": "https://press.bungie.com/blob/Bungie/2026/01/151553-71e47013/2026_Marathon_Runner_Blog_Press_Kit_Large_001.jpg",
+    "page_url": "https://press.bungie.com/Runner-Shell-Dev-Insight-press-kit",
+    "width": 3840,
+    "height": 2160,
+    "credit": "Bungie (official press kit, press.bungie.com)",
+    "palette": [
+      {
+        "hex": "#070911",
+        "pct": 14.8
+      },
+      {
+        "hex": "#232534",
+        "pct": 13.7
+      },
+      {
+        "hex": "#116C73",
+        "pct": 13.7
+      },
+      {
+        "hex": "#3A4556",
+        "pct": 13.6
+      },
+      {
+        "hex": "#054E5C",
+        "pct": 11.8
+      },
+      {
+        "hex": "#0B1423",
+        "pct": 11.5
+      },
+      {
+        "hex": "#141A29",
+        "pct": 10.7
+      },
+      {
+        "hex": "#329C8F",
+        "pct": 10.3
+      }
+    ],
+    "hue_mix": {
+      "blue/cobalt": 38.3,
+      "teal/cyan": 29.9,
+      "near-black": 19.4,
+      "grey/neutral": 7.2,
+      "yellow": 1.5,
+      "lime/acid": 1.4,
+      "green": 1.4,
+      "violet": 0.4,
+      "magenta/pink": 0.3,
+      "red": 0.3
+    }
+  },
+  {
+    "file": "runners/runner-cutout-dither-mtg.png",
+    "category": "runners",
+    "depicts": "Site character cut-out (transparent PNG): a runner with a white skull-like face mask, a dithered/glitched body, orange tags and a white arrow.",
+    "source_url": "https://images.contentstack.io/v3/assets/blt15f7b5c0d43ed112/blt0656353348a074b8/69806a3998d6ebf4e5ca3676/marathon.bungie.character.png",
+    "page_url": "https://www.marathonthegame.com/",
+    "width": 2864,
+    "height": 1424,
+    "credit": "Bungie (marathonthegame.com)",
+    "palette": [
+      {
+        "hex": "#02001F",
+        "pct": 15.9
+      },
+      {
+        "hex": "#010008",
+        "pct": 15.7
+      },
+      {
+        "hex": "#000003",
+        "pct": 15.5
+      },
+      {
+        "hex": "#000000",
+        "pct": 13.8
+      },
+      {
+        "hex": "#786A67",
+        "pct": 12.2
+      },
+      {
+        "hex": "#010005",
+        "pct": 9.9
+      },
+      {
+        "hex": "#1C1D3B",
+        "pct": 9.7
+      },
+      {
+        "hex": "#C3BFAB",
+        "pct": 7.3
+      }
+    ],
+    "hue_mix": {
+      "blue/cobalt": 42.2,
+      "near-black": 25.0,
+      "grey/neutral": 14.1,
+      "orange": 14.1,
+      "red": 4.7
+    }
+  },
+  {
+    "file": "runners/sentinel-cinematic-yt.jpg",
+    "category": "runners",
+    "depicts": "Thumbnail of the \"Sentinel Shell Cinematic\" (official): dark armoured Sentinel with a lime vertical MARATHON SENTINEL title block on red.",
+    "source_url": "https://i.ytimg.com/vi/4xKp_4mc5HM/maxresdefault.jpg",
+    "page_url": "https://www.youtube.com/watch?v=4xKp_4mc5HM",
+    "width": 1280,
+    "height": 720,
+    "credit": "Bungie (official Marathon YouTube channel thumbnail)",
+    "palette": [
+      {
+        "hex": "#110F1D",
+        "pct": 21.1
+      },
+      {
+        "hex": "#665B4D",
+        "pct": 15.5
+      },
+      {
+        "hex": "#D4072D",
+        "pct": 14.7
+      },
+      {
+        "hex": "#860D2E",
+        "pct": 12.4
+      },
+      {
+        "hex": "#382131",
+        "pct": 11.7
+      },
+      {
+        "hex": "#942841",
+        "pct": 10.7
+      },
+      {
+        "hex": "#90C959",
+        "pct": 10.3
+      },
+      {
+        "hex": "#2C1224",
+        "pct": 3.5
+      }
+    ],
+    "hue_mix": {
+      "red": 51.1,
+      "blue/cobalt": 11.1,
+      "green": 6.6,
+      "near-black": 6.0,
+      "magenta/pink": 5.3,
+      "lime/acid": 4.6,
+      "teal/cyan": 4.4,
+      "yellow": 3.6,
+      "grey/neutral": 2.7,
+      "violet": 2.5,
+      "orange": 2.1
+    }
+  },
+  {
+    "file": "runners/sentinel-s2-media-03.jpg",
+    "category": "runners",
+    "depicts": "Sentinel shell (red/black pixel-camo helmet and armour) aiming beside a huge stencilled \"08\" on a pastel violet-blue wall. Season 2 site media.",
+    "source_url": "https://images.contentstack.io/v3/assets/blt15f7b5c0d43ed112/bltb734dd9a73abaf7e/6a1619a55ec07c18ada255e8/S2-Media_Desktop_Slide-03.jpg",
+    "page_url": "https://www.marathonthegame.com/",
+    "width": 3840,
+    "height": 2160,
+    "credit": "Bungie (marathonthegame.com)",
+    "palette": [
+      {
+        "hex": "#1B0F1B",
+        "pct": 15.0
+      },
+      {
+        "hex": "#3D4689",
+        "pct": 13.6
+      },
+      {
+        "hex": "#804987",
+        "pct": 13.3
+      },
+      {
+        "hex": "#6A2844",
+        "pct": 12.9
+      },
+      {
+        "hex": "#9BA4D3",
+        "pct": 12.5
+      },
+      {
+        "hex": "#1F2649",
+        "pct": 11.3
+      },
+      {
+        "hex": "#6769AB",
+        "pct": 10.8
+      },
+      {
+        "hex": "#3F1E36",
+        "pct": 10.5
+      }
+    ],
+    "hue_mix": {
+      "blue/cobalt": 47.2,
+      "magenta/pink": 24.9,
+      "red": 11.8,
+      "violet": 10.5,
+      "near-black": 5.2,
+      "grey/neutral": 0.3
+    }
+  },
+  {
+    "file": "runners/thief-cinematic-yt.jpg",
+    "category": "runners",
+    "depicts": "Thumbnail of the \"Thief Shell Cinematic\": white Thief crouched on a green dome in an acid-green facility, white MARATHON THIEF type.",
+    "source_url": "https://i.ytimg.com/vi/wr6Q9J4Z8dQ/maxresdefault.jpg",
+    "page_url": "https://www.youtube.com/watch?v=wr6Q9J4Z8dQ",
+    "width": 1280,
+    "height": 720,
+    "credit": "Bungie (official Marathon YouTube channel thumbnail)",
+    "palette": [
+      {
+        "hex": "#277253",
+        "pct": 16.9
+      },
+      {
+        "hex": "#ADD46E",
+        "pct": 16.9
+      },
+      {
+        "hex": "#9CC760",
+        "pct": 13.4
+      },
+      {
+        "hex": "#709D4A",
+        "pct": 12.5
+      },
+      {
+        "hex": "#39915C",
+        "pct": 11.0
+      },
+      {
+        "hex": "#81B85A",
+        "pct": 10.9
+      },
+      {
+        "hex": "#104037",
+        "pct": 9.5
+      },
+      {
+        "hex": "#C0E868",
+        "pct": 9.0
+      }
+    ],
+    "hue_mix": {
+      "lime/acid": 46.9,
+      "green": 31.7,
+      "teal/cyan": 19.0,
+      "yellow": 1.3,
+      "blue/cobalt": 0.6,
+      "grey/neutral": 0.4,
+      "near-white": 0.2
+    }
+  },
+  {
+    "file": "runners/thief-collectors-statue-01.jpg",
+    "category": "runners",
+    "depicts": "Collector's Edition Thief statue, close-up of the face: black bob haircut, facial tattoos, white padded hood, clinical white background.",
+    "source_url": "https://press.bungie.com/blob/Bungie/2026/01/190434-15a5a171/Marathon-CE-Beauty-Thief01-1920x1080.jpg",
+    "page_url": "https://press.bungie.com/Marathon-pre-order-press-kit",
+    "width": 1920,
+    "height": 1080,
+    "credit": "Bungie (official press kit, press.bungie.com)",
+    "palette": [
+      {
+        "hex": "#AAB1B2",
+        "pct": 13.9
+      },
+      {
+        "hex": "#E6F0F3",
+        "pct": 13.4
+      },
+      {
+        "hex": "#EFF8FA",
+        "pct": 12.9
+      },
+      {
+        "hex": "#3C3D3E",
+        "pct": 12.8
+      },
+      {
+        "hex": "#111216",
+        "pct": 12.8
+      },
+      {
+        "hex": "#DAE3E6",
+        "pct": 12.5
+      },
+      {
+        "hex": "#C2CCD0",
+        "pct": 11.5
+      },
+      {
+        "hex": "#787877",
+        "pct": 10.3
+      }
+    ],
+    "hue_mix": {
+      "grey/neutral": 51.2,
+      "near-white": 39.6,
+      "near-black": 8.2,
+      "blue/cobalt": 0.8,
+      "red": 0.2,
+      "magenta/pink": 0.0,
+      "lime/acid": 0.0
+    }
+  },
+  {
+    "file": "runners/thief-collectors-statue-02.jpg",
+    "category": "runners",
+    "depicts": "Collector's Edition Thief statue, full figure. The white/black suit crouches on a marsh-grass base against a white seamless backdrop.",
+    "source_url": "https://press.bungie.com/blob/Bungie/2026/01/190434-15a5a171/Marathon-CE-Beauty-Thief03-1920x1080.jpg",
+    "page_url": "https://press.bungie.com/Marathon-pre-order-press-kit",
+    "width": 1920,
+    "height": 1080,
+    "credit": "Bungie (official press kit, press.bungie.com)",
+    "palette": [
+      {
+        "hex": "#E3EFF6",
+        "pct": 19.2
+      },
+      {
+        "hex": "#CBD4D9",
+        "pct": 15.6
+      },
+      {
+        "hex": "#DDEAF2",
+        "pct": 14.1
+      },
+      {
+        "hex": "#D8E3EA",
+        "pct": 12.5
+      },
+      {
+        "hex": "#1F372C",
+        "pct": 12.2
+      },
+      {
+        "hex": "#E7F2F8",
+        "pct": 10.0
+      },
+      {
+        "hex": "#E0EDF4",
+        "pct": 9.4
+      },
+      {
+        "hex": "#A4ADAC",
+        "pct": 7.0
+      }
+    ],
+    "hue_mix": {
+      "near-white": 67.0,
+      "grey/neutral": 23.8,
+      "green": 4.8,
+      "teal/cyan": 2.3,
+      "blue/cobalt": 1.1,
+      "near-black": 0.9,
+      "red": 0.0,
+      "orange": 0.0
+    }
+  },
+  {
+    "file": "runners/thief-runner-blog-05.jpg",
+    "category": "runners",
+    "depicts": "Thief shell (white padded hood and suit with + glyphs, black hair, inked cheek lines, magenta eyes; matches the Collector Edition statue) crouched with a controller piloting a small blue drone, in a grey/yellow facility under light rain.",
+    "source_url": "https://press.bungie.com/blob/Bungie/2026/01/151553-71e47013/2026_Marathon_Runner_Blog_Press_Kit_Large_006.jpg",
+    "page_url": "https://press.bungie.com/Runner-Shell-Dev-Insight-press-kit",
+    "width": 3840,
+    "height": 2160,
+    "credit": "Bungie (official press kit, press.bungie.com)",
+    "palette": [
+      {
+        "hex": "#292A37",
+        "pct": 16.6
+      },
+      {
+        "hex": "#57585F",
+        "pct": 13.9
+      },
+      {
+        "hex": "#0D0E16",
+        "pct": 13.2
+      },
+      {
+        "hex": "#333758",
+        "pct": 12.5
+      },
+      {
+        "hex": "#404154",
+        "pct": 12.4
+      },
+      {
+        "hex": "#202131",
+        "pct": 11.5
+      },
+      {
+        "hex": "#181B30",
+        "pct": 10.0
+      },
+      {
+        "hex": "#A0A287",
+        "pct": 9.8
+      }
+    ],
+    "hue_mix": {
+      "blue/cobalt": 49.4,
+      "grey/neutral": 29.6,
+      "near-black": 10.0,
+      "yellow": 9.3,
+      "near-white": 0.9,
+      "violet": 0.6,
+      "orange": 0.1,
+      "magenta/pink": 0.0
+    }
+  },
+  {
+    "file": "runners/triage-cinematic-yt.jpg",
+    "category": "runners",
+    "depicts": "Thumbnail of the \"Triage Shell Cinematic\": Triage with glowing blue med-drones in a dark corridor, white MARATHON TRIAGE type.",
+    "source_url": "https://i.ytimg.com/vi/FgrypWZivBs/maxresdefault.jpg",
+    "page_url": "https://www.youtube.com/watch?v=FgrypWZivBs",
+    "width": 1280,
+    "height": 720,
+    "credit": "Bungie (official Marathon YouTube channel thumbnail)",
+    "palette": [
+      {
+        "hex": "#062144",
+        "pct": 18.1
+      },
+      {
+        "hex": "#053461",
+        "pct": 15.9
+      },
+      {
+        "hex": "#0F2124",
+        "pct": 13.7
+      },
+      {
+        "hex": "#2C5769",
+        "pct": 12.4
+      },
+      {
+        "hex": "#010D28",
+        "pct": 11.6
+      },
+      {
+        "hex": "#87B980",
+        "pct": 10.3
+      },
+      {
+        "hex": "#041228",
+        "pct": 10.2
+      },
+      {
+        "hex": "#16313B",
+        "pct": 7.6
+      }
+    ],
+    "hue_mix": {
+      "blue/cobalt": 65.4,
+      "teal/cyan": 14.7,
+      "green": 7.8,
+      "lime/acid": 6.2,
+      "near-black": 3.8,
+      "grey/neutral": 2.0,
+      "yellow": 0.1,
+      "near-white": 0.0
+    }
+  },
+  {
+    "file": "runners/triage-runner-blog-04.jpg",
+    "category": "runners",
+    "depicts": "Triage (confirmed visually, ~95%, research/09 2b): teal/black shell with a split purple/white face, green eyes, red ear module and a yellow + medic mark, commanding the twin-cube Med-Drone (cobalt hand decals, speaker-grille face) over a downed runner. Acid-lime piping, hazard stripes, vertical ATTACH edge-tape text.",
+    "source_url": "https://press.bungie.com/blob/Bungie/2026/01/151553-71e47013/2026_Marathon_Runner_Blog_Press_Kit_Large_005.jpg",
+    "page_url": "https://press.bungie.com/Runner-Shell-Dev-Insight-press-kit",
+    "width": 3840,
+    "height": 2160,
+    "credit": "Bungie (official press kit, press.bungie.com)",
+    "palette": [
+      {
+        "hex": "#31341D",
+        "pct": 17.1
+      },
+      {
+        "hex": "#3F5524",
+        "pct": 16.8
+      },
+      {
+        "hex": "#101210",
+        "pct": 13.2
+      },
+      {
+        "hex": "#627552",
+        "pct": 11.8
+      },
+      {
+        "hex": "#7CA998",
+        "pct": 11.6
+      },
+      {
+        "hex": "#3B4324",
+        "pct": 10.6
+      },
+      {
+        "hex": "#585C47",
+        "pct": 10.4
+      },
+      {
+        "hex": "#1B2D2E",
+        "pct": 8.4
+      }
+    ],
+    "hue_mix": {
+      "lime/acid": 38.0,
+      "grey/neutral": 14.3,
+      "blue/cobalt": 12.4,
+      "near-black": 9.3,
+      "yellow": 8.6,
+      "teal/cyan": 7.2,
+      "orange": 4.9,
+      "green": 2.6,
+      "red": 1.9,
+      "near-white": 0.5,
+      "violet": 0.2,
+      "magenta/pink": 0.1
+    }
+  },
+  {
+    "file": "runners/vandal-cinematic-yt.jpg",
+    "category": "runners",
+    "depicts": "Thumbnail of the \"Vandal Shell Cinematic\": a pale masked Vandal with a red glowing fist on pale blue-grey, white VANDAL type and lime pixel border.",
+    "source_url": "https://i.ytimg.com/vi/MiAuW_YAlwA/maxresdefault.jpg",
+    "page_url": "https://www.youtube.com/watch?v=MiAuW_YAlwA",
+    "width": 1280,
+    "height": 720,
+    "credit": "Bungie (official Marathon YouTube channel thumbnail)",
+    "palette": [
+      {
+        "hex": "#ACBDC3",
+        "pct": 18.4
+      },
+      {
+        "hex": "#172557",
+        "pct": 14.8
+      },
+      {
+        "hex": "#8FA3B2",
+        "pct": 14.5
+      },
+      {
+        "hex": "#AE756F",
+        "pct": 14.2
+      },
+      {
+        "hex": "#4E5D71",
+        "pct": 11.9
+      },
+      {
+        "hex": "#4C3455",
+        "pct": 9.2
+      },
+      {
+        "hex": "#CDE293",
+        "pct": 8.8
+      },
+      {
+        "hex": "#A3ADB1",
+        "pct": 8.2
+      }
+    ],
+    "hue_mix": {
+      "blue/cobalt": 40.0,
+      "grey/neutral": 21.4,
+      "red": 10.6,
+      "lime/acid": 7.6,
+      "orange": 7.3,
+      "near-white": 3.4,
+      "violet": 3.1,
+      "magenta/pink": 2.3,
+      "yellow": 2.3,
+      "green": 1.8,
+      "teal/cyan": 0.0
+    }
+  },
+  {
+    "file": "runners/vandal-runner-blog-03.jpg",
+    "category": "runners",
+    "depicts": "Vandal shell (white blunt-fringe spiky hair, white jacket, pink/cobalt cuffs) firing its arm knockback cannon point-blank at a downed runner in a blue lab corridor. Identified by matching the in-game bio art.",
+    "source_url": "https://press.bungie.com/blob/Bungie/2026/01/151553-71e47013/2026_Marathon_Runner_Blog_Press_Kit_Large_004.jpg",
+    "page_url": "https://press.bungie.com/Runner-Shell-Dev-Insight-press-kit",
+    "width": 3840,
+    "height": 2160,
+    "credit": "Bungie (official press kit, press.bungie.com)",
+    "palette": [
+      {
+        "hex": "#173A86",
+        "pct": 20.2
+      },
+      {
+        "hex": "#071034",
+        "pct": 16.0
+      },
+      {
+        "hex": "#3C529C",
+        "pct": 15.0
+      },
+      {
+        "hex": "#091A4F",
+        "pct": 11.7
+      },
+      {
+        "hex": "#1C285E",
+        "pct": 10.7
+      },
+      {
+        "hex": "#5A82C4",
+        "pct": 9.6
+      },
+      {
+        "hex": "#333E85",
+        "pct": 9.6
+      },
+      {
+        "hex": "#101F57",
+        "pct": 7.2
+      }
+    ],
+    "hue_mix": {
+      "blue/cobalt": 95.1,
+      "violet": 2.3,
+      "magenta/pink": 1.1,
+      "near-black": 1.0,
+      "grey/neutral": 0.4,
+      "red": 0.3
+    }
+  },
+  {
+    "file": "factions/nucaloric-187-ad-yt.jpg",
+    "category": "factions",
+    "depicts": "NuCaloric faction in-world ad (\"A Message from Gus Moraine, NuCaloric\"): a white field, magenta \"NuCaloric 187\" wordmark, and a white/magenta food-pouch product render labelled BURGER 2X.",
+    "source_url": "https://i.ytimg.com/vi/44ctXlQMk9E/maxresdefault.jpg",
+    "page_url": "https://www.youtube.com/watch?v=44ctXlQMk9E",
+    "width": 1280,
+    "height": 720,
+    "credit": "Bungie (official Marathon YouTube channel thumbnail)",
+    "palette": [
+      {
+        "hex": "#FFFFFF",
+        "pct": 57.5
+      },
+      {
+        "hex": "#CC0B56",
+        "pct": 12.0
+      },
+      {
+        "hex": "#B9B1AB",
+        "pct": 10.4
+      },
+      {
+        "hex": "#B45575",
+        "pct": 7.4
+      },
+      {
+        "hex": "#D6D0D0",
+        "pct": 5.2
+      },
+      {
+        "hex": "#F7F6F6",
+        "pct": 3.1
+      },
+      {
+        "hex": "#FEFFFC",
+        "pct": 2.4
+      },
+      {
+        "hex": "#FDFFFF",
+        "pct": 2.1
+      }
+    ],
+    "hue_mix": {
+      "near-white": 62.3,
+      "red": 22.2,
+      "grey/neutral": 14.0,
+      "yellow": 1.2,
+      "orange": 0.3
+    }
+  },
+  {
+    "file": "factions/sekiguchi-shirt-merch.jpg",
+    "category": "factions",
+    "depicts": "Official Sekiguchi faction merch (file named Sekiguchi_Shirt): a black tee with a pale-green silkworm graphic on a light grey field, with a lime vertical MARATHON band. The silkworm reads as Sekiguchi Genetics iconography.",
+    "source_url": "https://press.bungie.com/blob/Bungie/2025/04/121841-b43570aa/Sekiguchi_Shirt_Social_02_1080x1080.jpg",
+    "page_url": "https://press.bungie.com/Marathon-Gameplay-Reveal-Press-Kit",
+    "width": 1080,
+    "height": 1080,
+    "credit": "Bungie (official press kit, press.bungie.com)",
+    "palette": [
+      {
+        "hex": "#CFCFCF",
+        "pct": 45.7
+      },
+      {
+        "hex": "#121212",
+        "pct": 26.9
+      },
+      {
+        "hex": "#101010",
+        "pct": 15.5
+      },
+      {
+        "hex": "#C2F23D",
+        "pct": 6.9
+      },
+      {
+        "hex": "#CFCFD1",
+        "pct": 1.8
+      },
+      {
+        "hex": "#2F3228",
+        "pct": 1.5
+      },
+      {
+        "hex": "#A4CF6B",
+        "pct": 1.2
+      },
+      {
+        "hex": "#0F1203",
+        "pct": 0.4
+      }
+    ],
+    "hue_mix": {
+      "grey/neutral": 50.5,
+      "near-black": 40.1,
+      "lime/acid": 7.8,
+      "green": 1.5,
+      "near-white": 0.0
+    }
+  },
+  {
+    "file": "factions/uesc-bombardier-drone.jpg",
+    "category": "factions",
+    "depicts": "UESC Bombardier Drone (red/white enemy craft) over a blue UESC block in daylight forest, Season 1 finale.",
+    "source_url": "https://press.bungie.com/blob/Bungie/2026/05/191823-79a1e7a2/2026_UESC_Press_Kit_Bombardier_Drone_V1_3840x2160.jpg",
+    "page_url": "https://press.bungie.com/Marathon-Season-1-finale-press-kit",
+    "width": 3840,
+    "height": 2160,
+    "credit": "Bungie (official press kit, press.bungie.com)",
+    "palette": [
+      {
+        "hex": "#80A8BF",
+        "pct": 18.3
+      },
+      {
+        "hex": "#030922",
+        "pct": 13.9
+      },
+      {
+        "hex": "#49848A",
+        "pct": 13.6
+      },
+      {
+        "hex": "#082348",
+        "pct": 12.4
+      },
+      {
+        "hex": "#6D93A6",
+        "pct": 11.6
+      },
+      {
+        "hex": "#1C364E",
+        "pct": 10.8
+      },
+      {
+        "hex": "#52475E",
+        "pct": 10.8
+      },
+      {
+        "hex": "#A7BDC2",
+        "pct": 8.7
+      }
+    ],
+    "hue_mix": {
+      "blue/cobalt": 72.9,
+      "near-black": 6.8,
+      "teal/cyan": 4.9,
+      "red": 3.1,
+      "lime/acid": 3.0,
+      "green": 2.7,
+      "grey/neutral": 1.9,
+      "near-white": 1.5,
+      "magenta/pink": 1.3,
+      "yellow": 1.0,
+      "violet": 0.6,
+      "orange": 0.3
+    }
+  },
+  {
+    "file": "factions/uesc-speaker-towers.jpg",
+    "category": "factions",
+    "depicts": "UESC (the colonial authority, not one of the six corporate factions): a huge blue UESC-branded speaker tower and stacked lime crates in a pale foggy forest, Season 1 finale event.",
+    "source_url": "https://press.bungie.com/blob/Bungie/2026/05/191823-79a1e7a2/2026_UESC_Press_Kit_Speaker_Towers_V1_3840x2160.jpg",
+    "page_url": "https://press.bungie.com/Marathon-Season-1-finale-press-kit",
+    "width": 3840,
+    "height": 2160,
+    "credit": "Bungie (official press kit, press.bungie.com)",
+    "palette": [
+      {
+        "hex": "#719BBB",
+        "pct": 21.6
+      },
+      {
+        "hex": "#465A74",
+        "pct": 13.8
+      },
+      {
+        "hex": "#314E5A",
+        "pct": 13.1
+      },
+      {
+        "hex": "#4D7790",
+        "pct": 11.8
+      },
+      {
+        "hex": "#1D3D33",
+        "pct": 11.2
+      },
+      {
+        "hex": "#14243A",
+        "pct": 10.6
+      },
+      {
+        "hex": "#668AAA",
+        "pct": 9.4
+      },
+      {
+        "hex": "#83A6C0",
+        "pct": 8.6
+      }
+    ],
+    "hue_mix": {
+      "blue/cobalt": 83.8,
+      "green": 11.0,
+      "teal/cyan": 1.6,
+      "grey/neutral": 1.0,
+      "red": 0.6,
+      "near-black": 0.6,
+      "magenta/pink": 0.5,
+      "violet": 0.3,
+      "lime/acid": 0.3,
+      "near-white": 0.2,
+      "orange": 0.1,
+      "yellow": 0.0
+    }
+  },
+  {
+    "file": "environments/cryo-archive-01.jpg",
+    "category": "environments",
+    "depicts": "Cryo Archive (UESC Marathon colony ship interior): a red-lit multi-level hall with runners on catwalks under cold white light.",
+    "source_url": "https://press.bungie.com/blob/Bungie/2026/03/191600-fa2526b7/2026_Marathon_Cryo_Unlock_Press_Kit_LARGE_01.jpg",
+    "page_url": "https://press.bungie.com/Cryo-Archive-press-kit",
+    "width": 3840,
+    "height": 2160,
+    "credit": "Bungie (official press kit, press.bungie.com)",
+    "palette": [
+      {
+        "hex": "#250713",
+        "pct": 16.9
+      },
+      {
+        "hex": "#360715",
+        "pct": 15.5
+      },
+      {
+        "hex": "#1B0610",
+        "pct": 13.8
+      },
+      {
+        "hex": "#5F70A6",
+        "pct": 13.5
+      },
+      {
+        "hex": "#93B4D6",
+        "pct": 12.5
+      },
+      {
+        "hex": "#12030C",
+        "pct": 11.1
+      },
+      {
+        "hex": "#21163C",
+        "pct": 9.6
+      },
+      {
+        "hex": "#3E1838",
+        "pct": 7.0
+      }
+    ],
+    "hue_mix": {
+      "blue/cobalt": 31.5,
+      "red": 24.2,
+      "near-black": 20.4,
+      "magenta/pink": 16.0,
+      "violet": 5.9,
+      "teal/cyan": 0.7,
+      "near-white": 0.7,
+      "grey/neutral": 0.5,
+      "lime/acid": 0.0,
+      "orange": 0.0
+    }
+  },
+  {
+    "file": "environments/cryo-archive-02.jpg",
+    "category": "environments",
+    "depicts": "Cryo Archive: a cobalt-blue chamber with pink conduit tentacles and a black studded machine. First-person white rifle with a pixel sight.",
+    "source_url": "https://press.bungie.com/blob/Bungie/2026/03/191600-fa2526b7/2026_Marathon_Cryo_Unlock_Press_Kit_LARGE_02.jpg",
+    "page_url": "https://press.bungie.com/Cryo-Archive-press-kit",
+    "width": 3840,
+    "height": 2160,
+    "credit": "Bungie (official press kit, press.bungie.com)",
+    "palette": [
+      {
+        "hex": "#1F3BA7",
+        "pct": 24.5
+      },
+      {
+        "hex": "#06082D",
+        "pct": 16.0
+      },
+      {
+        "hex": "#0A2080",
+        "pct": 15.1
+      },
+      {
+        "hex": "#5562C2",
+        "pct": 13.5
+      },
+      {
+        "hex": "#9BA4E2",
+        "pct": 11.2
+      },
+      {
+        "hex": "#4445AD",
+        "pct": 10.8
+      },
+      {
+        "hex": "#14237A",
+        "pct": 5.3
+      },
+      {
+        "hex": "#2C2171",
+        "pct": 3.5
+      }
+    ],
+    "hue_mix": {
+      "blue/cobalt": 83.1,
+      "violet": 7.6,
+      "near-black": 5.7,
+      "magenta/pink": 2.3,
+      "near-white": 1.1,
+      "grey/neutral": 0.2
+    }
+  },
+  {
+    "file": "environments/cryo-archive-04.jpg",
+    "category": "environments",
+    "depicts": "Cryo Archive: a crimson room of red conduit coils and blue floor mats. First-person blue/white pistol with a \"07\" counter.",
+    "source_url": "https://press.bungie.com/blob/Bungie/2026/03/191600-fa2526b7/2026_Marathon_Cryo_Unlock_Press_Kit_LARGE_05.jpg",
+    "page_url": "https://press.bungie.com/Cryo-Archive-press-kit",
+    "width": 3840,
+    "height": 2160,
+    "credit": "Bungie (official press kit, press.bungie.com)",
+    "palette": [
+      {
+        "hex": "#10010C",
+        "pct": 26.7
+      },
+      {
+        "hex": "#8A0627",
+        "pct": 19.3
+      },
+      {
+        "hex": "#1F0528",
+        "pct": 14.1
+      },
+      {
+        "hex": "#58021A",
+        "pct": 13.1
+      },
+      {
+        "hex": "#120217",
+        "pct": 8.1
+      },
+      {
+        "hex": "#482C66",
+        "pct": 7.9
+      },
+      {
+        "hex": "#72010A",
+        "pct": 6.4
+      },
+      {
+        "hex": "#700D2D",
+        "pct": 4.4
+      }
+    ],
+    "hue_mix": {
+      "red": 51.4,
+      "near-black": 24.0,
+      "magenta/pink": 12.2,
+      "blue/cobalt": 9.1,
+      "violet": 3.1,
+      "orange": 0.1,
+      "teal/cyan": 0.0,
+      "grey/neutral": 0.0
+    }
+  },
+  {
+    "file": "environments/cryo-archive-05.jpg",
+    "category": "environments",
+    "depicts": "Cryo Archive: symmetrical cryo-pod racks (white \"I\" glyph panels) in deep blue/violet light, with a red laser across the walkway.",
+    "source_url": "https://press.bungie.com/blob/Bungie/2026/03/191600-fa2526b7/2026_Marathon_Cryo_Unlock_Press_Kit_LARGE_08.jpg",
+    "page_url": "https://press.bungie.com/Cryo-Archive-press-kit",
+    "width": 3840,
+    "height": 2160,
+    "credit": "Bungie (official press kit, press.bungie.com)",
+    "palette": [
+      {
+        "hex": "#353FAD",
+        "pct": 15.3
+      },
+      {
+        "hex": "#131F7E",
+        "pct": 15.1
+      },
+      {
+        "hex": "#0A1261",
+        "pct": 13.3
+      },
+      {
+        "hex": "#242893",
+        "pct": 13.2
+      },
+      {
+        "hex": "#070D55",
+        "pct": 12.9
+      },
+      {
+        "hex": "#040434",
+        "pct": 12.5
+      },
+      {
+        "hex": "#7C82D2",
+        "pct": 10.8
+      },
+      {
+        "hex": "#1A156E",
+        "pct": 6.9
+      }
+    ],
+    "hue_mix": {
+      "blue/cobalt": 96.5,
+      "violet": 1.9,
+      "magenta/pink": 1.0,
+      "near-white": 0.3,
+      "yellow": 0.2,
+      "red": 0.1,
+      "grey/neutral": 0.1,
+      "orange": 0.0
+    }
+  },
+  {
+    "file": "environments/cryo-archive-06.jpg",
+    "category": "environments",
+    "depicts": "Cryo Archive: UESC security robots (red mech with ESC markings, blue drones) firing pink lasers in a blue hall.",
+    "source_url": "https://press.bungie.com/blob/Bungie/2026/03/191600-fa2526b7/2026_Marathon_Cryo_Unlock_Press_Kit_LARGE_09.jpg",
+    "page_url": "https://press.bungie.com/Cryo-Archive-press-kit",
+    "width": 3840,
+    "height": 2160,
+    "credit": "Bungie (official press kit, press.bungie.com)",
+    "palette": [
+      {
+        "hex": "#3551AC",
+        "pct": 23.1
+      },
+      {
+        "hex": "#0A092D",
+        "pct": 15.6
+      },
+      {
+        "hex": "#5763B8",
+        "pct": 14.5
+      },
+      {
+        "hex": "#7B89C9",
+        "pct": 11.2
+      },
+      {
+        "hex": "#15266C",
+        "pct": 10.3
+      },
+      {
+        "hex": "#5254AA",
+        "pct": 9.4
+      },
+      {
+        "hex": "#6E2141",
+        "pct": 8.8
+      },
+      {
+        "hex": "#302E62",
+        "pct": 7.2
+      }
+    ],
+    "hue_mix": {
+      "blue/cobalt": 69.9,
+      "red": 12.5,
+      "violet": 6.5,
+      "near-black": 4.3,
+      "magenta/pink": 3.9,
+      "grey/neutral": 2.3,
+      "orange": 0.3,
+      "near-white": 0.2,
+      "teal/cyan": 0.1
+    }
+  },
+  {
+    "file": "environments/cryo-archive-07.jpg",
+    "category": "environments",
+    "depicts": "Cryo Archive: a huge dark blue hall with magenta smoke over a floor of black/white cow-pattern blocks.",
+    "source_url": "https://press.bungie.com/blob/Bungie/2026/03/191600-fa2526b7/2026_Marathon_Cryo_Unlock_Press_Kit_LARGE_13.jpg",
+    "page_url": "https://press.bungie.com/Cryo-Archive-press-kit",
+    "width": 3840,
+    "height": 2160,
+    "credit": "Bungie (official press kit, press.bungie.com)",
+    "palette": [
+      {
+        "hex": "#001863",
+        "pct": 18.7
+      },
+      {
+        "hex": "#01328E",
+        "pct": 17.5
+      },
+      {
+        "hex": "#020A3B",
+        "pct": 17.4
+      },
+      {
+        "hex": "#8182D5",
+        "pct": 12.8
+      },
+      {
+        "hex": "#3E5BB5",
+        "pct": 12.3
+      },
+      {
+        "hex": "#01093B",
+        "pct": 10.0
+      },
+      {
+        "hex": "#28388E",
+        "pct": 6.0
+      },
+      {
+        "hex": "#151042",
+        "pct": 5.2
+      }
+    ],
+    "hue_mix": {
+      "blue/cobalt": 86.2,
+      "violet": 5.3,
+      "magenta/pink": 4.4,
+      "near-black": 3.5,
+      "red": 0.6,
+      "grey/neutral": 0.0
+    }
+  },
+  {
+    "file": "environments/dec2025-press-09.jpg",
+    "category": "environments",
+    "depicts": "Dec 2025 press screenshot: a cobalt-blue lab with blue egg-like pods and UESC enemies. First-person weapon with a pixel sight.",
+    "source_url": "https://press.bungie.com/blob/Bungie/2025/12/151703-e4735172/2025_DEC_Marathon_Press_Kit_Large_003.jpg",
+    "page_url": "https://press.bungie.com/Marathon-December-2025-Press-Kit",
+    "width": 3840,
+    "height": 2160,
+    "credit": "Bungie (official press kit, press.bungie.com)",
+    "palette": [
+      {
+        "hex": "#1E357F",
+        "pct": 17.0
+      },
+      {
+        "hex": "#1A2968",
+        "pct": 16.0
+      },
+      {
+        "hex": "#304F9D",
+        "pct": 15.0
+      },
+      {
+        "hex": "#121535",
+        "pct": 13.7
+      },
+      {
+        "hex": "#2A2552",
+        "pct": 10.9
+      },
+      {
+        "hex": "#4C80CD",
+        "pct": 10.5
+      },
+      {
+        "hex": "#2E3A7D",
+        "pct": 9.2
+      },
+      {
+        "hex": "#162563",
+        "pct": 7.8
+      }
+    ],
+    "hue_mix": {
+      "blue/cobalt": 92.0,
+      "violet": 5.5,
+      "near-black": 1.4,
+      "magenta/pink": 0.7,
+      "grey/neutral": 0.4,
+      "orange": 0.0
+    },
+    "also_at": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3065800/56d5dedc360ba2744057f5d58f577e40bcd1ac65/ss_56d5dedc360ba2744057f5d58f577e40bcd1ac65.1920x1080.jpg"
+    ]
+  },
+  {
+    "file": "environments/dec2025-press-10.jpg",
+    "category": "environments",
+    "depicts": "Dec 2025 press screenshot: a sunlit green marsh of standing water and tall grass with ruined pylons. Runners wade through, a red-armoured shell in the foreground. Likely Dire Marsh.",
+    "source_url": "https://press.bungie.com/blob/Bungie/2025/12/151703-e4735172/2025_DEC_Marathon_Press_Kit_Large_011.jpg",
+    "page_url": "https://press.bungie.com/Marathon-December-2025-Press-Kit",
+    "width": 3840,
+    "height": 2160,
+    "credit": "Bungie (official press kit, press.bungie.com)",
+    "palette": [
+      {
+        "hex": "#3F4427",
+        "pct": 14.4
+      },
+      {
+        "hex": "#9BA181",
+        "pct": 13.3
+      },
+      {
+        "hex": "#0D0D07",
+        "pct": 13.3
+      },
+      {
+        "hex": "#787A4C",
+        "pct": 12.2
+      },
+      {
+        "hex": "#555C36",
+        "pct": 11.9
+      },
+      {
+        "hex": "#2F2F1C",
+        "pct": 11.8
+      },
+      {
+        "hex": "#CED1B5",
+        "pct": 11.7
+      },
+      {
+        "hex": "#1A1F14",
+        "pct": 11.4
+      }
+    ],
+    "hue_mix": {
+      "yellow": 38.2,
+      "near-black": 17.1,
+      "lime/acid": 16.0,
+      "grey/neutral": 15.5,
+      "green": 5.9,
+      "near-white": 3.6,
+      "orange": 1.6,
+      "teal/cyan": 1.0,
+      "red": 1.0,
+      "blue/cobalt": 0.2
+    },
+    "also_at": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3065800/61ca79eb9da9e2d77e10c0ba32c097ea01ebede7/ss_61ca79eb9da9e2d77e10c0ba32c097ea01ebede7.1920x1080.jpg",
+      "https://image.api.playstation.com/vulcan/ap/rnd/202512/1100/2c9f17a256d4f4f31ca1aab6ca019f52d0c769daed476f0c.jpg",
+      "https://images.contentstack.io/v3/assets/blt15f7b5c0d43ed112/blt2e4284984df61e07/69806b6b69244c6e668dce47/Marathon.bungie.death.dealers1.jpg"
+    ]
+  },
+  {
+    "file": "environments/dec2025-press-12.jpg",
+    "category": "environments",
+    "depicts": "Dec 2025 press screenshot: a hot-pink room with neon \"THANKGODITS...\" script on the wall, mannequins, and a runner aiming.",
+    "source_url": "https://press.bungie.com/blob/Bungie/2025/12/151703-e4735172/2025_DEC_Marathon_Press_Kit_Large_014.jpg",
+    "page_url": "https://press.bungie.com/Marathon-December-2025-Press-Kit",
+    "width": 3839,
+    "height": 2160,
+    "credit": "Bungie (official press kit, press.bungie.com)",
+    "palette": [
+      {
+        "hex": "#2C0A16",
+        "pct": 13.9
+      },
+      {
+        "hex": "#BE4892",
+        "pct": 13.6
+      },
+      {
+        "hex": "#9D2067",
+        "pct": 13.3
+      },
+      {
+        "hex": "#470D26",
+        "pct": 12.8
+      },
+      {
+        "hex": "#16060B",
+        "pct": 12.5
+      },
+      {
+        "hex": "#AC3277",
+        "pct": 11.8
+      },
+      {
+        "hex": "#750F43",
+        "pct": 11.1
+      },
+      {
+        "hex": "#74184B",
+        "pct": 11.0
+      }
+    ],
+    "hue_mix": {
+      "magenta/pink": 65.7,
+      "red": 25.3,
+      "near-black": 8.9,
+      "orange": 0.0
+    },
+    "also_at": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3065800/ff3794d11f1ea74661271f5ae47b7b9e6aa5901b/ss_ff3794d11f1ea74661271f5ae47b7b9e6aa5901b.1920x1080.jpg"
+    ]
+  },
+  {
+    "file": "environments/forest-zone-ps-4k.jpg",
+    "category": "environments",
+    "depicts": "A sunlit fern forest with god-rays. First-person weapon. 4K store screenshot.",
+    "source_url": "https://image.api.playstation.com/vulcan/ap/rnd/202512/1100/9dcb4c19d584a78002ab57b770f631976783722746572a92.jpg",
+    "page_url": "https://www.playstation.com/en-us/games/marathon/",
+    "width": 3840,
+    "height": 2160,
+    "credit": "Bungie (PlayStation Store / playstation.com media)",
+    "palette": [
+      {
+        "hex": "#111409",
+        "pct": 13.9
+      },
+      {
+        "hex": "#767B4D",
+        "pct": 13.4
+      },
+      {
+        "hex": "#282813",
+        "pct": 13.4
+      },
+      {
+        "hex": "#353A1E",
+        "pct": 13.1
+      },
+      {
+        "hex": "#4F502C",
+        "pct": 12.4
+      },
+      {
+        "hex": "#1A1C0E",
+        "pct": 12.0
+      },
+      {
+        "hex": "#080904",
+        "pct": 11.1
+      },
+      {
+        "hex": "#C7CAB3",
+        "pct": 10.7
+      }
+    ],
+    "hue_mix": {
+      "yellow": 36.5,
+      "near-black": 29.0,
+      "lime/acid": 17.3,
+      "grey/neutral": 9.3,
+      "near-white": 3.3,
+      "orange": 2.1,
+      "green": 0.9,
+      "teal/cyan": 0.8,
+      "blue/cobalt": 0.3,
+      "red": 0.3
+    },
+    "also_at": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3065800/1a2035410e3637918229a6664d2835d036b71176/ss_1a2035410e3637918229a6664d2835d036b71176.1920x1080.jpg"
+    ]
+  },
+  {
+    "file": "environments/launch-trailer-still-02.jpg",
+    "category": "environments",
+    "depicts": "Launch trailer still (2.36:1): a yellow-walled corridor, a runner sliding through blue fluid. First-person red weapon.",
+    "source_url": "https://press.bungie.com/blob/Bungie/2026/02/122230-fc820db0/Marathon_Launchtrailer_Screenshot_04.png",
+    "page_url": "https://press.bungie.com/State-of-Play-February-2026-press-kit---Server-Slam-and-PlayStation-Pl",
+    "width": 3840,
+    "height": 1628,
+    "credit": "Bungie (official press kit, press.bungie.com)",
+    "notes": "converted from PNG to JPG (q92)",
+    "palette": [
+      {
+        "hex": "#D8BC3A",
+        "pct": 17.7
+      },
+      {
+        "hex": "#37241F",
+        "pct": 13.0
+      },
+      {
+        "hex": "#5A2E0E",
+        "pct": 13.0
+      },
+      {
+        "hex": "#E8D06C",
+        "pct": 12.4
+      },
+      {
+        "hex": "#1A0A02",
+        "pct": 12.4
+      },
+      {
+        "hex": "#775420",
+        "pct": 11.2
+      },
+      {
+        "hex": "#AC893B",
+        "pct": 10.3
+      },
+      {
+        "hex": "#CAAA53",
+        "pct": 10.1
+      }
+    ],
+    "hue_mix": {
+      "orange": 65.0,
+      "yellow": 23.8,
+      "near-black": 5.3,
+      "red": 2.5,
+      "blue/cobalt": 2.3,
+      "grey/neutral": 0.6,
+      "near-white": 0.2,
+      "violet": 0.1,
+      "magenta/pink": 0.1
+    }
+  },
+  {
+    "file": "environments/night-marsh-moon-s2.jpg",
+    "category": "environments",
+    "depicts": "Season 2 Night Marsh: a huge violet moon over a deep-navy marsh with a lit red UESC structure.",
+    "source_url": "https://images.contentstack.io/v3/assets/blt15f7b5c0d43ed112/blt3c14ce8d87eee7d5/6a1619a5c9eb3c4307610cdf/S2-Media_Desktop_Slide-02.jpg",
+    "page_url": "https://www.marathonthegame.com/",
+    "width": 3840,
+    "height": 2160,
+    "credit": "Bungie (marathonthegame.com)",
+    "palette": [
+      {
+        "hex": "#020203",
+        "pct": 17.5
+      },
+      {
+        "hex": "#030509",
+        "pct": 17.0
+      },
+      {
+        "hex": "#13274E",
+        "pct": 15.1
+      },
+      {
+        "hex": "#0D1A32",
+        "pct": 13.0
+      },
+      {
+        "hex": "#050B15",
+        "pct": 12.8
+      },
+      {
+        "hex": "#06152C",
+        "pct": 11.8
+      },
+      {
+        "hex": "#395091",
+        "pct": 10.4
+      },
+      {
+        "hex": "#010101",
+        "pct": 2.5
+      }
+    ],
+    "hue_mix": {
+      "blue/cobalt": 50.1,
+      "near-black": 49.3,
+      "violet": 0.3,
+      "grey/neutral": 0.1,
+      "red": 0.1,
+      "orange": 0.0,
+      "magenta/pink": 0.0
+    }
+  },
+  {
+    "file": "environments/perimeter-expedition-symbiosis.jpg",
+    "category": "environments",
+    "depicts": "Perimeter during the Expedition/Symbiosis update: lilac-pink and white alien growth towers over pale rock. First-person tan weapon with a \"CAUTION\" label.",
+    "source_url": "https://press.bungie.com/blob/Bungie/2026/11/092216-ac935a18/Expedition_Blog_Perimeter_01_1920x814.jpg",
+    "page_url": "https://press.bungie.com/Marathon-Symbiosis-press-kit",
+    "width": 1920,
+    "height": 814,
+    "credit": "Bungie (official press kit, press.bungie.com)",
+    "palette": [
+      {
+        "hex": "#7E6C91",
+        "pct": 13.8
+      },
+      {
+        "hex": "#B092C8",
+        "pct": 13.7
+      },
+      {
+        "hex": "#CDBEDE",
+        "pct": 13.1
+      },
+      {
+        "hex": "#785477",
+        "pct": 12.7
+      },
+      {
+        "hex": "#B6ABD2",
+        "pct": 12.3
+      },
+      {
+        "hex": "#9C73A0",
+        "pct": 12.2
+      },
+      {
+        "hex": "#9A87B9",
+        "pct": 12.0
+      },
+      {
+        "hex": "#3D323E",
+        "pct": 10.2
+      }
+    ],
+    "hue_mix": {
+      "violet": 54.0,
+      "magenta/pink": 15.9,
+      "grey/neutral": 11.0,
+      "blue/cobalt": 5.7,
+      "near-white": 4.9,
+      "red": 3.0,
+      "orange": 2.1,
+      "yellow": 2.0,
+      "near-black": 0.9,
+      "lime/acid": 0.3,
+      "teal/cyan": 0.2,
+      "green": 0.1
+    }
+  },
+  {
+    "file": "environments/s2-nightfall-02.jpg",
+    "category": "environments",
+    "depicts": "Season 2 Night Marsh: a red-pink lightning-lit storm over a dark marsh.",
+    "source_url": "https://press.bungie.com/blob/Bungie/2026/05/271524-b08d4b19/2026_Marathon_S2_Launch_Press_Kit_LARGE_005.jpg",
+    "page_url": "https://press.bungie.com/Marathon-Season-2-launch-press-kit",
+    "width": 3840,
+    "height": 2160,
+    "credit": "Bungie (official press kit, press.bungie.com)",
+    "palette": [
+      {
+        "hex": "#020201",
+        "pct": 16.5
+      },
+      {
+        "hex": "#182C3F",
+        "pct": 16.1
+      },
+      {
+        "hex": "#665464",
+        "pct": 14.2
+      },
+      {
+        "hex": "#0B0E11",
+        "pct": 12.0
+      },
+      {
+        "hex": "#18161B",
+        "pct": 11.9
+      },
+      {
+        "hex": "#9A897B",
+        "pct": 11.3
+      },
+      {
+        "hex": "#060E18",
+        "pct": 9.7
+      },
+      {
+        "hex": "#5B364D",
+        "pct": 8.3
+      }
+    ],
+    "hue_mix": {
+      "near-black": 37.1,
+      "blue/cobalt": 27.0,
+      "red": 10.5,
+      "grey/neutral": 6.3,
+      "magenta/pink": 5.3,
+      "yellow": 4.4,
+      "teal/cyan": 3.3,
+      "violet": 3.1,
+      "orange": 1.6,
+      "lime/acid": 0.7,
+      "green": 0.7
+    }
+  },
+  {
+    "file": "environments/s2-nightfall-03.jpg",
+    "category": "environments",
+    "depicts": "Season 2: the Sentinel shell (red pixel helmet, \"19\" chest number) in a rainy night with a UESC sign.",
+    "source_url": "https://press.bungie.com/blob/Bungie/2026/05/271524-b08d4b19/2026_Marathon_S2_Launch_Press_Kit_LARGE_006.jpg",
+    "page_url": "https://press.bungie.com/Marathon-Season-2-launch-press-kit",
+    "width": 3840,
+    "height": 2160,
+    "credit": "Bungie (official press kit, press.bungie.com)",
+    "palette": [
+      {
+        "hex": "#091015",
+        "pct": 25.6
+      },
+      {
+        "hex": "#222B37",
+        "pct": 15.9
+      },
+      {
+        "hex": "#0C1922",
+        "pct": 13.8
+      },
+      {
+        "hex": "#191C20",
+        "pct": 13.0
+      },
+      {
+        "hex": "#03040B",
+        "pct": 12.8
+      },
+      {
+        "hex": "#54615D",
+        "pct": 9.5
+      },
+      {
+        "hex": "#240D0F",
+        "pct": 5.3
+      },
+      {
+        "hex": "#060E1D",
+        "pct": 4.2
+      }
+    ],
+    "hue_mix": {
+      "near-black": 50.1,
+      "blue/cobalt": 22.4,
+      "teal/cyan": 6.9,
+      "green": 6.4,
+      "grey/neutral": 6.3,
+      "red": 4.9,
+      "orange": 1.7,
+      "lime/acid": 0.4,
+      "violet": 0.3,
+      "yellow": 0.3,
+      "near-white": 0.1
+    }
+  },
+  {
+    "file": "environments/s2-nightfall-04.jpg",
+    "category": "environments",
+    "depicts": "Season 2: a red/yellow hazard-lit room with a red turret robot firing a laser.",
+    "source_url": "https://press.bungie.com/blob/Bungie/2026/05/271524-b08d4b19/2026_Marathon_S2_Launch_Press_Kit_LARGE_010.jpg",
+    "page_url": "https://press.bungie.com/Marathon-Season-2-launch-press-kit",
+    "width": 3840,
+    "height": 2160,
+    "credit": "Bungie (official press kit, press.bungie.com)",
+    "palette": [
+      {
+        "hex": "#5D471E",
+        "pct": 17.7
+      },
+      {
+        "hex": "#351F0F",
+        "pct": 15.8
+      },
+      {
+        "hex": "#060203",
+        "pct": 13.8
+      },
+      {
+        "hex": "#AA4A2C",
+        "pct": 13.1
+      },
+      {
+        "hex": "#A36D3A",
+        "pct": 12.6
+      },
+      {
+        "hex": "#BCA156",
+        "pct": 10.5
+      },
+      {
+        "hex": "#170D08",
+        "pct": 10.4
+      },
+      {
+        "hex": "#752412",
+        "pct": 6.1
+      }
+    ],
+    "hue_mix": {
+      "orange": 39.1,
+      "red": 23.3,
+      "yellow": 18.6,
+      "near-black": 17.7,
+      "lime/acid": 0.9,
+      "grey/neutral": 0.3,
+      "near-white": 0.1,
+      "magenta/pink": 0.1,
+      "green": 0.0
+    }
+  },
+  {
+    "file": "environments/server-slam-04.jpg",
+    "category": "environments",
+    "depicts": "Server Slam press shot: a giant red alien spider/tick creature attacking runners on orange-lit ground.",
+    "source_url": "https://press.bungie.com/blob/Bungie/2026/02/231903-2e0cb499/2026_Marathon_Server_Slam_PressKit_Large_06.jpg",
+    "page_url": "https://press.bungie.com/Marathon-Server-Slam-press-kit",
+    "width": 3840,
+    "height": 2160,
+    "credit": "Bungie (official press kit, press.bungie.com)",
+    "palette": [
+      {
+        "hex": "#867817",
+        "pct": 15.1
+      },
+      {
+        "hex": "#190402",
+        "pct": 14.7
+      },
+      {
+        "hex": "#4C4A33",
+        "pct": 14.3
+      },
+      {
+        "hex": "#452013",
+        "pct": 12.1
+      },
+      {
+        "hex": "#231D19",
+        "pct": 11.9
+      },
+      {
+        "hex": "#7E260E",
+        "pct": 11.3
+      },
+      {
+        "hex": "#8C4B21",
+        "pct": 11.0
+      },
+      {
+        "hex": "#B3AC35",
+        "pct": 9.7
+      }
+    ],
+    "hue_mix": {
+      "orange": 36.6,
+      "red": 19.0,
+      "yellow": 17.0,
+      "near-black": 10.5,
+      "grey/neutral": 6.7,
+      "lime/acid": 5.6,
+      "blue/cobalt": 3.3,
+      "near-white": 1.0,
+      "violet": 0.1,
+      "magenta/pink": 0.1,
+      "teal/cyan": 0.0,
+      "green": 0.0
+    }
+  },
+  {
+    "file": "environments/symbiosis-extraction.jpg",
+    "category": "environments",
+    "depicts": "Symbiosis: an extraction point in a crimson-and-lilac overgrown marsh, with alien flora and dead trees.",
+    "source_url": "https://press.bungie.com/blob/Bungie/2026/11/092216-ac935a18/Symbiosis_Extraction.jpg",
+    "page_url": "https://press.bungie.com/Marathon-Symbiosis-press-kit",
+    "width": 3840,
+    "height": 2160,
+    "credit": "Bungie (official press kit, press.bungie.com)",
+    "palette": [
+      {
+        "hex": "#822028",
+        "pct": 15.7
+      },
+      {
+        "hex": "#A390B7",
+        "pct": 13.9
+      },
+      {
+        "hex": "#8B6C8C",
+        "pct": 13.4
+      },
+      {
+        "hex": "#DDDEE8",
+        "pct": 13.1
+      },
+      {
+        "hex": "#401421",
+        "pct": 11.6
+      },
+      {
+        "hex": "#BDB2D0",
+        "pct": 11.2
+      },
+      {
+        "hex": "#513D61",
+        "pct": 10.8
+      },
+      {
+        "hex": "#85475B",
+        "pct": 10.3
+      }
+    ],
+    "hue_mix": {
+      "red": 34.1,
+      "violet": 19.0,
+      "near-white": 14.7,
+      "magenta/pink": 12.0,
+      "grey/neutral": 10.6,
+      "blue/cobalt": 9.1,
+      "near-black": 0.4,
+      "orange": 0.0
+    }
+  },
+  {
+    "file": "environments/symbiosis-sunken-reservoir.jpg",
+    "category": "environments",
+    "depicts": "Symbiosis \"Sunken Reservoir\": a red-armoured runner in front of orange industrial machinery.",
+    "source_url": "https://press.bungie.com/blob/Bungie/2026/11/092216-ac935a18/Symbiosis_Sunken_Reservoir.jpg",
+    "page_url": "https://press.bungie.com/Marathon-Symbiosis-press-kit",
+    "width": 3840,
+    "height": 2160,
+    "credit": "Bungie (official press kit, press.bungie.com)",
+    "palette": [
+      {
+        "hex": "#D24318",
+        "pct": 22.4
+      },
+      {
+        "hex": "#783F31",
+        "pct": 20.5
+      },
+      {
+        "hex": "#2A0403",
+        "pct": 16.2
+      },
+      {
+        "hex": "#60221B",
+        "pct": 13.6
+      },
+      {
+        "hex": "#C87A5D",
+        "pct": 7.9
+      },
+      {
+        "hex": "#8F2113",
+        "pct": 6.9
+      },
+      {
+        "hex": "#381A17",
+        "pct": 6.4
+      },
+      {
+        "hex": "#B85131",
+        "pct": 6.0
+      }
+    ],
+    "hue_mix": {
+      "red": 85.2,
+      "orange": 10.7,
+      "near-black": 3.1,
+      "near-white": 0.7,
+      "grey/neutral": 0.1,
+      "blue/cobalt": 0.1,
+      "yellow": 0.1
+    }
+  },
+  {
+    "file": "environments/tau-ceti-iv-orbit-reveal-cinematic.jpg",
+    "category": "environments",
+    "depicts": "Tau Ceti IV seen from orbit with drifting debris and a wrecked satellite/pod. Reveal cinematic still.",
+    "source_url": "https://press.bungie.com/blob/Bungie/2025/04/121839-d5eaf4db/2025_Marathon__Reveal_Cinematic_LARGE_04.jpg",
+    "page_url": "https://press.bungie.com/Marathon-Gameplay-Reveal-Press-Kit",
+    "width": 3840,
+    "height": 1920,
+    "credit": "Bungie (official press kit, press.bungie.com)",
+    "palette": [
+      {
+        "hex": "#28352C",
+        "pct": 19.5
+      },
+      {
+        "hex": "#4F6B60",
+        "pct": 13.3
+      },
+      {
+        "hex": "#C0C9A7",
+        "pct": 12.4
+      },
+      {
+        "hex": "#7A7F69",
+        "pct": 12.4
+      },
+      {
+        "hex": "#85B29A",
+        "pct": 12.2
+      },
+      {
+        "hex": "#284643",
+        "pct": 12.1
+      },
+      {
+        "hex": "#434D3E",
+        "pct": 10.5
+      },
+      {
+        "hex": "#1A241C",
+        "pct": 7.6
+      }
+    ],
+    "hue_mix": {
+      "teal/cyan": 34.1,
+      "grey/neutral": 27.1,
+      "green": 16.5,
+      "yellow": 12.2,
+      "lime/acid": 5.3,
+      "near-black": 2.8,
+      "near-white": 1.5,
+      "orange": 0.5
+    }
+  },
+  {
+    "file": "environments/the-cradle-environment.jpg",
+    "category": "environments",
+    "depicts": "The Cradle (Season 2 hub): a teal-lit chamber with a glowing white pixel-cloud \"tree\" above a node of cables.",
+    "source_url": "https://press.bungie.com/blob/Bungie/2026/05/271524-ee6a0e52/Cradle_Enviormental_large.jpg",
+    "page_url": "https://press.bungie.com/Marathon-Season-2-launch-press-kit",
+    "width": 3840,
+    "height": 2160,
+    "credit": "Bungie (official press kit, press.bungie.com)",
+    "palette": [
+      {
+        "hex": "#C7DCD4",
+        "pct": 13.6
+      },
+      {
+        "hex": "#305251",
+        "pct": 13.1
+      },
+      {
+        "hex": "#426A67",
+        "pct": 13.0
+      },
+      {
+        "hex": "#234040",
+        "pct": 12.6
+      },
+      {
+        "hex": "#1A3131",
+        "pct": 12.5
+      },
+      {
+        "hex": "#112021",
+        "pct": 12.0
+      },
+      {
+        "hex": "#8CB8AF",
+        "pct": 11.8
+      },
+      {
+        "hex": "#5C8D88",
+        "pct": 11.4
+      }
+    ],
+    "hue_mix": {
+      "teal/cyan": 77.1,
+      "grey/neutral": 12.5,
+      "near-white": 7.0,
+      "near-black": 2.8,
+      "green": 0.6
+    }
+  },
+  {
+    "file": "environments/uesc-colony-night-landscape.jpg",
+    "category": "environments",
+    "depicts": "UESC colony complex at night under a pale violet moon. A white UESC wordmark on a long low building, tall dark pylons, storm clouds. Site artwork.",
+    "source_url": "https://images.contentstack.io/v3/assets/blt15f7b5c0d43ed112/blt021b3b473bfef4ff/69806a57a740fb3aec7fa2fc/marathon.bungie.uesc.landscape.png",
+    "page_url": "https://www.marathonthegame.com/",
+    "width": 3840,
+    "height": 1885,
+    "credit": "Bungie (marathonthegame.com)",
+    "notes": "downscaled from 6666x3273; converted from PNG to JPG (q92)",
+    "palette": [
+      {
+        "hex": "#323F53",
+        "pct": 16.6
+      },
+      {
+        "hex": "#16212E",
+        "pct": 14.6
+      },
+      {
+        "hex": "#111C2A",
+        "pct": 13.0
+      },
+      {
+        "hex": "#22313F",
+        "pct": 12.4
+      },
+      {
+        "hex": "#202633",
+        "pct": 11.9
+      },
+      {
+        "hex": "#2F3449",
+        "pct": 11.5
+      },
+      {
+        "hex": "#0D1628",
+        "pct": 10.2
+      },
+      {
+        "hex": "#5A6B80",
+        "pct": 9.8
+      }
+    ],
+    "hue_mix": {
+      "blue/cobalt": 85.8,
+      "grey/neutral": 4.2,
+      "teal/cyan": 2.8,
+      "near-black": 2.6,
+      "lime/acid": 1.3,
+      "yellow": 0.8,
+      "magenta/pink": 0.6,
+      "green": 0.5,
+      "violet": 0.5,
+      "red": 0.5,
+      "orange": 0.3
+    }
+  },
+  {
+    "file": "environments/uesc-tick-cordon.jpg",
+    "category": "environments",
+    "depicts": "UESC Tick Cordon area (Season 1 finale): a white/blue runner aiming in front of acid-yellow walls and red laser fences.",
+    "source_url": "https://press.bungie.com/blob/Bungie/2026/05/191823-79a1e7a2/2026_UESC_Press_Kit_Tick_Cordon_Area_V1_3840x2160.jpg",
+    "page_url": "https://press.bungie.com/Marathon-Season-1-finale-press-kit",
+    "width": 3840,
+    "height": 2160,
+    "credit": "Bungie (official press kit, press.bungie.com)",
+    "palette": [
+      {
+        "hex": "#18160F",
+        "pct": 17.3
+      },
+      {
+        "hex": "#6B3817",
+        "pct": 14.9
+      },
+      {
+        "hex": "#252D25",
+        "pct": 14.1
+      },
+      {
+        "hex": "#B2B524",
+        "pct": 13.4
+      },
+      {
+        "hex": "#070806",
+        "pct": 12.5
+      },
+      {
+        "hex": "#0D1211",
+        "pct": 12.0
+      },
+      {
+        "hex": "#6E622B",
+        "pct": 8.2
+      },
+      {
+        "hex": "#42140C",
+        "pct": 7.6
+      }
+    ],
+    "hue_mix": {
+      "near-black": 32.8,
+      "orange": 23.6,
+      "yellow": 16.3,
+      "red": 10.8,
+      "teal/cyan": 7.0,
+      "blue/cobalt": 4.3,
+      "lime/acid": 2.3,
+      "grey/neutral": 1.7,
+      "green": 1.0,
+      "magenta/pink": 0.2
+    }
+  },
+  {
+    "file": "ui/convert-matter-selection.jpg",
+    "category": "ui",
+    "depicts": "\"CONVERT MATTER\" screen: black UI with a serif headline, item grid of coloured rarity tiles, lime/teal confirm buttons.",
+    "source_url": "https://press.bungie.com/blob/Bungie/2026/05/271524-ee6a0e52/Convert-Matter_LVL50_Selection_EN_large.jpg",
+    "page_url": "https://press.bungie.com/Marathon-Season-2-launch-press-kit",
+    "width": 3840,
+    "height": 2160,
+    "credit": "Bungie (official press kit, press.bungie.com)",
+    "palette": [
+      {
+        "hex": "#131316",
+        "pct": 33.0
+      },
+      {
+        "hex": "#0A0A0C",
+        "pct": 26.0
+      },
+      {
+        "hex": "#1D1B21",
+        "pct": 15.5
+      },
+      {
+        "hex": "#111013",
+        "pct": 11.4
+      },
+      {
+        "hex": "#4D5E3A",
+        "pct": 7.5
+      },
+      {
+        "hex": "#090A0C",
+        "pct": 3.9
+      },
+      {
+        "hex": "#0A090C",
+        "pct": 1.7
+      },
+      {
+        "hex": "#0A0B0C",
+        "pct": 0.9
+      }
+    ],
+    "hue_mix": {
+      "near-black": 75.7,
+      "grey/neutral": 10.6,
+      "yellow": 3.1,
+      "lime/acid": 2.7,
+      "blue/cobalt": 2.5,
+      "teal/cyan": 2.0,
+      "violet": 1.3,
+      "red": 0.8,
+      "green": 0.5,
+      "magenta/pink": 0.5,
+      "orange": 0.3
+    }
+  },
+  {
+    "file": "ui/cradle-lvl50-stats.jpg",
+    "category": "ui",
+    "depicts": "The Cradle progression screen at level 50: multicolour stat bars (orange/red/blue/green) and a wireframe body diagram on black.",
+    "source_url": "https://press.bungie.com/blob/Bungie/2026/05/271524-ee6a0e52/Cradle_LVL50_EN_large.jpg",
+    "page_url": "https://press.bungie.com/Marathon-Season-2-launch-press-kit",
+    "width": 3840,
+    "height": 2160,
+    "credit": "Bungie (official press kit, press.bungie.com)",
+    "palette": [
+      {
+        "hex": "#020202",
+        "pct": 37.6
+      },
+      {
+        "hex": "#111114",
+        "pct": 32.0
+      },
+      {
+        "hex": "#3E3A40",
+        "pct": 16.7
+      },
+      {
+        "hex": "#030404",
+        "pct": 6.1
+      },
+      {
+        "hex": "#010101",
+        "pct": 3.3
+      },
+      {
+        "hex": "#030202",
+        "pct": 1.7
+      },
+      {
+        "hex": "#020201",
+        "pct": 1.4
+      },
+      {
+        "hex": "#010202",
+        "pct": 1.2
+      }
+    ],
+    "hue_mix": {
+      "near-black": 73.4,
+      "grey/neutral": 11.2,
+      "blue/cobalt": 7.8,
+      "red": 3.0,
+      "teal/cyan": 1.9,
+      "orange": 1.8,
+      "violet": 0.7,
+      "lime/acid": 0.3
+    }
+  },
+  {
+    "file": "ui/cradle-menu-sentinel.jpg",
+    "category": "ui",
+    "depicts": "Cradle menu with the SENTINEL shell selected: shell portrait column at left, the red pixel-masked Sentinel render, ability list panel.",
+    "source_url": "https://press.bungie.com/blob/Bungie/2026/05/271524-ee6a0e52/Cradle-Menu_Sentinel_large.jpg",
+    "page_url": "https://press.bungie.com/Marathon-Season-2-launch-press-kit",
+    "width": 3840,
+    "height": 2160,
+    "credit": "Bungie (official press kit, press.bungie.com)",
+    "palette": [
+      {
+        "hex": "#131316",
+        "pct": 26.5
+      },
+      {
+        "hex": "#3B1C3C",
+        "pct": 15.4
+      },
+      {
+        "hex": "#500512",
+        "pct": 14.6
+      },
+      {
+        "hex": "#69567E",
+        "pct": 10.8
+      },
+      {
+        "hex": "#200B17",
+        "pct": 8.8
+      },
+      {
+        "hex": "#8B051A",
+        "pct": 8.4
+      },
+      {
+        "hex": "#121316",
+        "pct": 8.0
+      },
+      {
+        "hex": "#2C142B",
+        "pct": 7.4
+      }
+    ],
+    "hue_mix": {
+      "red": 33.7,
+      "near-black": 27.3,
+      "grey/neutral": 14.6,
+      "violet": 9.9,
+      "magenta/pink": 9.9,
+      "blue/cobalt": 3.8,
+      "orange": 0.3,
+      "near-white": 0.2,
+      "teal/cyan": 0.2,
+      "lime/acid": 0.1,
+      "green": 0.0
+    }
+  },
+  {
+    "file": "ui/exfiltrated-perimeter-fiu.png",
+    "category": "ui",
+    "depicts": "\"EXFILTRATED / PERIMETER BEGINNER | RUN\" results banner in lime over a green-helmeted runner in a teal room. In-game capture.",
+    "source_url": "https://assets.fontsinuse.com/static/use-media-items/294/293704/upto-700xauto/6a22f6fb/@2x/Marathon%20Screenshot%202026-06-05%20-%2016-52-24-41.png",
+    "page_url": "https://fontsinuse.com/uses/67879/marathon-2026-video-game-1",
+    "width": 1400,
+    "height": 875,
+    "credit": "Bungie (in-game UI; capture published on Fonts In Use)",
+    "palette": [
+      {
+        "hex": "#0E6C64",
+        "pct": 17.0
+      },
+      {
+        "hex": "#03100F",
+        "pct": 15.9
+      },
+      {
+        "hex": "#081E1B",
+        "pct": 13.1
+      },
+      {
+        "hex": "#021C1E",
+        "pct": 13.1
+      },
+      {
+        "hex": "#020707",
+        "pct": 11.8
+      },
+      {
+        "hex": "#0B3638",
+        "pct": 10.5
+      },
+      {
+        "hex": "#023741",
+        "pct": 9.9
+      },
+      {
+        "hex": "#66CA41",
+        "pct": 8.7
+      }
+    ],
+    "hue_mix": {
+      "teal/cyan": 42.0,
+      "near-black": 34.1,
+      "blue/cobalt": 10.6,
+      "lime/acid": 9.1,
+      "green": 3.1,
+      "grey/neutral": 1.0,
+      "yellow": 0.0
+    }
+  },
+  {
+    "file": "ui/expedition-flash-boost.jpg",
+    "category": "ui",
+    "depicts": "Expedition \"FLASH BOOST\" selection UI: three cards with blue/green/red headers on black.",
+    "source_url": "https://press.bungie.com/blob/Bungie/2026/11/171840-754ee598/Expedition_Blog_Boost_02_1920x814.jpg",
+    "page_url": "https://press.bungie.com/Marathon-Symbiosis-press-kit",
+    "width": 1920,
+    "height": 818,
+    "credit": "Bungie (official press kit, press.bungie.com)",
+    "palette": [
+      {
+        "hex": "#131316",
+        "pct": 25.6
+      },
+      {
+        "hex": "#2E292E",
+        "pct": 19.8
+      },
+      {
+        "hex": "#212026",
+        "pct": 14.4
+      },
+      {
+        "hex": "#1C2127",
+        "pct": 10.8
+      },
+      {
+        "hex": "#16151E",
+        "pct": 9.1
+      },
+      {
+        "hex": "#465B5A",
+        "pct": 8.2
+      },
+      {
+        "hex": "#1E1827",
+        "pct": 7.9
+      },
+      {
+        "hex": "#0A0B0D",
+        "pct": 4.2
+      }
+    ],
+    "hue_mix": {
+      "grey/neutral": 31.7,
+      "near-black": 27.7,
+      "blue/cobalt": 22.7,
+      "teal/cyan": 7.0,
+      "red": 6.3,
+      "violet": 3.7,
+      "lime/acid": 0.4,
+      "magenta/pink": 0.2,
+      "green": 0.2,
+      "yellow": 0.1
+    }
+  },
+  {
+    "file": "ui/hud-green-corridor-ps-4k.jpg",
+    "category": "ui",
+    "depicts": "Gameplay HUD, green corridor (4K store version).",
+    "source_url": "https://image.api.playstation.com/vulcan/ap/rnd/202606/0403/71506114567377630cef973e04ed170c4a54e2aa6e695e71.jpg",
+    "page_url": "https://www.playstation.com/en-us/games/marathon/",
+    "width": 3840,
+    "height": 2160,
+    "credit": "Bungie (PlayStation Store / playstation.com media)",
+    "palette": [
+      {
+        "hex": "#011504",
+        "pct": 28.0
+      },
+      {
+        "hex": "#0D7021",
+        "pct": 17.1
+      },
+      {
+        "hex": "#00440D",
+        "pct": 13.8
+      },
+      {
+        "hex": "#01480E",
+        "pct": 10.2
+      },
+      {
+        "hex": "#001504",
+        "pct": 9.7
+      },
+      {
+        "hex": "#229E46",
+        "pct": 9.7
+      },
+      {
+        "hex": "#0D160C",
+        "pct": 6.0
+      },
+      {
+        "hex": "#1B4A22",
+        "pct": 5.4
+      }
+    ],
+    "hue_mix": {
+      "green": 61.4,
+      "near-black": 31.4,
+      "grey/neutral": 2.1,
+      "lime/acid": 1.6,
+      "orange": 0.9,
+      "teal/cyan": 0.7,
+      "yellow": 0.6,
+      "violet": 0.4,
+      "magenta/pink": 0.4,
+      "blue/cobalt": 0.3,
+      "red": 0.2
+    },
+    "also_at": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3065800/0e2c92f7cdf26d06c793101b26efb572ac8b3102/ss_0e2c92f7cdf26d06c793101b26efb572ac8b3102.1920x1080.jpg"
+    ]
+  },
+  {
+    "file": "ui/hud-red-firefight-ps-4k.jpg",
+    "category": "ui",
+    "depicts": "Gameplay HUD, red firefight (4K store version).",
+    "source_url": "https://image.api.playstation.com/vulcan/ap/rnd/202606/0403/a0b8fb9b2760bf77b92dafef1a0009af4385ac438aed44f0.jpg",
+    "page_url": "https://www.playstation.com/en-us/games/marathon/",
+    "width": 3840,
+    "height": 2160,
+    "credit": "Bungie (PlayStation Store / playstation.com media)",
+    "palette": [
+      {
+        "hex": "#5A0403",
+        "pct": 19.1
+      },
+      {
+        "hex": "#0B0303",
+        "pct": 15.7
+      },
+      {
+        "hex": "#020101",
+        "pct": 13.7
+      },
+      {
+        "hex": "#740B08",
+        "pct": 13.5
+      },
+      {
+        "hex": "#B36054",
+        "pct": 12.1
+      },
+      {
+        "hex": "#360404",
+        "pct": 10.3
+      },
+      {
+        "hex": "#6C1F1E",
+        "pct": 7.9
+      },
+      {
+        "hex": "#360B0C",
+        "pct": 7.6
+      }
+    ],
+    "hue_mix": {
+      "red": 69.7,
+      "near-black": 27.9,
+      "magenta/pink": 1.0,
+      "grey/neutral": 0.7,
+      "orange": 0.6,
+      "lime/acid": 0.1,
+      "violet": 0.0,
+      "green": 0.0
+    },
+    "also_at": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3065800/43cd320382cb63d6eba654d6fd47d4faf76dac89/ss_43cd320382cb63d6eba654d6fd47d4faf76dac89.1920x1080.jpg"
+    ]
+  },
+  {
+    "file": "ui/in-run-hud-marsh-fiu.png",
+    "category": "ui",
+    "depicts": "In-run HUD in a foggy marsh with dead trees: an objective toast top-right and squad status bottom-left. In-game capture.",
+    "source_url": "https://assets.fontsinuse.com/static/use-media-items/294/293703/upto-700xauto/6a22f6fb/@2x/Marathon%20Screenshot%202026-06-05%20-%2016-41-07-69.png",
+    "page_url": "https://fontsinuse.com/uses/67879/marathon-2026-video-game-1",
+    "width": 1400,
+    "height": 875,
+    "credit": "Bungie (in-game UI; capture published on Fonts In Use)",
+    "palette": [
+      {
+        "hex": "#4784A4",
+        "pct": 14.4
+      },
+      {
+        "hex": "#598BA7",
+        "pct": 14.2
+      },
+      {
+        "hex": "#162129",
+        "pct": 13.8
+      },
+      {
+        "hex": "#94B2C3",
+        "pct": 13.4
+      },
+      {
+        "hex": "#060A0E",
+        "pct": 12.5
+      },
+      {
+        "hex": "#436F88",
+        "pct": 11.6
+      },
+      {
+        "hex": "#6998B1",
+        "pct": 10.7
+      },
+      {
+        "hex": "#27465B",
+        "pct": 9.3
+      }
+    ],
+    "hue_mix": {
+      "blue/cobalt": 82.6,
+      "near-black": 11.2,
+      "grey/neutral": 2.4,
+      "teal/cyan": 2.0,
+      "orange": 1.0,
+      "green": 0.5,
+      "lime/acid": 0.2,
+      "yellow": 0.0
+    }
+  },
+  {
+    "file": "ui/main-menu-shells-vault-fiu.png",
+    "category": "ui",
+    "depicts": "Main menu: SHELLS / VAULT / ARMORY / FACTIONS / CODEX / CUSTOMIZE list, a green-armoured runner and a lime PREPARE button. In-game capture.",
+    "source_url": "https://assets.fontsinuse.com/static/use-media-items/294/293690/upto-700xauto/6a36344f/@2x/Marathon%20Screenshot%202026-06-05%20-%2021-00-23-76.png",
+    "page_url": "https://fontsinuse.com/uses/67879/marathon-2026-video-game-1",
+    "width": 1400,
+    "height": 875,
+    "credit": "Bungie (in-game UI; capture published on Fonts In Use)",
+    "palette": [
+      {
+        "hex": "#0C0D0E",
+        "pct": 14.8
+      },
+      {
+        "hex": "#2F5650",
+        "pct": 14.0
+      },
+      {
+        "hex": "#2D3C38",
+        "pct": 13.4
+      },
+      {
+        "hex": "#567F79",
+        "pct": 12.9
+      },
+      {
+        "hex": "#4A6360",
+        "pct": 12.4
+      },
+      {
+        "hex": "#1B2928",
+        "pct": 11.6
+      },
+      {
+        "hex": "#82B48F",
+        "pct": 10.8
+      },
+      {
+        "hex": "#101D1D",
+        "pct": 10.1
+      }
+    ],
+    "hue_mix": {
+      "teal/cyan": 56.6,
+      "near-black": 18.2,
+      "grey/neutral": 16.3,
+      "green": 6.0,
+      "lime/acid": 2.0,
+      "orange": 0.4,
+      "blue/cobalt": 0.2,
+      "near-white": 0.2,
+      "red": 0.0
+    }
+  },
+  {
+    "file": "ui/priority-contract-rewards-fiu.png",
+    "category": "ui",
+    "depicts": "\"PRIORITY CONTRACT REWARDS\" screen: serif headline, a weapon render on a navy field, reward tiles and a CONTINUE button. In-game capture.",
+    "source_url": "https://assets.fontsinuse.com/static/use-media-items/294/293705/upto-700xauto/6a2388c4/@2x/Marathon%20Screenshot%202026-06-03%20-%2010-30-36-94.png",
+    "page_url": "https://fontsinuse.com/uses/67879/marathon-2026-video-game-1",
+    "width": 1400,
+    "height": 875,
+    "credit": "Bungie (in-game UI; capture published on Fonts In Use)",
+    "palette": [
+      {
+        "hex": "#131316",
+        "pct": 22.0
+      },
+      {
+        "hex": "#1E2B54",
+        "pct": 21.7
+      },
+      {
+        "hex": "#16204A",
+        "pct": 12.3
+      },
+      {
+        "hex": "#131216",
+        "pct": 12.1
+      },
+      {
+        "hex": "#121214",
+        "pct": 10.2
+      },
+      {
+        "hex": "#0B1028",
+        "pct": 9.2
+      },
+      {
+        "hex": "#161926",
+        "pct": 7.1
+      },
+      {
+        "hex": "#505970",
+        "pct": 5.5
+      }
+    ],
+    "hue_mix": {
+      "blue/cobalt": 44.8,
+      "near-black": 40.2,
+      "grey/neutral": 10.4,
+      "teal/cyan": 3.0,
+      "near-white": 0.6,
+      "violet": 0.5,
+      "orange": 0.2,
+      "red": 0.1,
+      "lime/acid": 0.1,
+      "green": 0.0
+    }
+  },
+  {
+    "file": "ui/rewards-pass-vox-nocturna-fiu.png",
+    "category": "ui",
+    "depicts": "Rewards pass page: premium item grid and a \"VOX NOCTURNA\" weapon style render on navy. In-game capture.",
+    "source_url": "https://assets.fontsinuse.com/static/use-media-items/294/293707/upto-700xauto/6a22f7e4/@2x/Marathon%20Screenshot%202026-06-05%20-%2023-08-31-70.png",
+    "page_url": "https://fontsinuse.com/uses/67879/marathon-2026-video-game-1",
+    "width": 1400,
+    "height": 875,
+    "credit": "Bungie (in-game UI; capture published on Fonts In Use)",
+    "palette": [
+      {
+        "hex": "#131316",
+        "pct": 25.9
+      },
+      {
+        "hex": "#1E274B",
+        "pct": 20.9
+      },
+      {
+        "hex": "#121215",
+        "pct": 15.8
+      },
+      {
+        "hex": "#111835",
+        "pct": 11.8
+      },
+      {
+        "hex": "#201C2B",
+        "pct": 9.3
+      },
+      {
+        "hex": "#0B0D18",
+        "pct": 8.0
+      },
+      {
+        "hex": "#485265",
+        "pct": 6.6
+      },
+      {
+        "hex": "#241025",
+        "pct": 1.7
+      }
+    ],
+    "hue_mix": {
+      "blue/cobalt": 41.4,
+      "near-black": 39.8,
+      "grey/neutral": 10.7,
+      "red": 2.4,
+      "teal/cyan": 1.7,
+      "yellow": 1.1,
+      "orange": 1.0,
+      "violet": 0.9,
+      "lime/acid": 0.5,
+      "magenta/pink": 0.3,
+      "green": 0.2
+    }
+  },
+  {
+    "file": "ui/shell-select-destroyer-fiu.png",
+    "category": "ui",
+    "depicts": "Shell select: a column of eight shell portraits with DESTROYER selected (white armour, blue/red visor) and an ability list (Search and Destroy, Riot Barricade, Thruster, Tactical Sprint). In-game capture.",
+    "source_url": "https://assets.fontsinuse.com/static/use-media-items/294/293691/upto-700xauto/6a36344a/@2x/Marathon%20Screenshot%202026-06-05%20-%2021-00-52-69.png",
+    "page_url": "https://fontsinuse.com/uses/67879/marathon-2026-video-game-1",
+    "width": 1400,
+    "height": 875,
+    "credit": "Bungie (in-game UI; capture published on Fonts In Use)",
+    "palette": [
+      {
+        "hex": "#131316",
+        "pct": 21.5
+      },
+      {
+        "hex": "#121316",
+        "pct": 17.0
+      },
+      {
+        "hex": "#25435C",
+        "pct": 14.1
+      },
+      {
+        "hex": "#051D32",
+        "pct": 12.1
+      },
+      {
+        "hex": "#82A0AB",
+        "pct": 11.2
+      },
+      {
+        "hex": "#09131D",
+        "pct": 10.2
+      },
+      {
+        "hex": "#151F40",
+        "pct": 7.2
+      },
+      {
+        "hex": "#181518",
+        "pct": 6.5
+      }
+    ],
+    "hue_mix": {
+      "near-black": 42.4,
+      "blue/cobalt": 34.3,
+      "grey/neutral": 15.2,
+      "teal/cyan": 4.9,
+      "red": 1.0,
+      "green": 0.5,
+      "magenta/pink": 0.5,
+      "violet": 0.4,
+      "orange": 0.3,
+      "lime/acid": 0.3,
+      "near-white": 0.2,
+      "yellow": 0.0
+    }
+  },
+  {
+    "file": "ui/vault-breaker-armory.jpg",
+    "category": "ui",
+    "depicts": "Armory screen (Vault Breaker mid-S2 update): weapon grid with coloured rarity tiles, dark UI.",
+    "source_url": "https://press.bungie.com/blob/Bungie/2026/07/211703-ea1959c0/VB_Armory_1920x1080.jpg",
+    "page_url": "https://press.bungie.com/Marathon-mid-Season-2-update-press-kit",
+    "width": 1920,
+    "height": 1080,
+    "credit": "Bungie (official press kit, press.bungie.com)",
+    "palette": [
+      {
+        "hex": "#131316",
+        "pct": 27.3
+      },
+      {
+        "hex": "#0E0E10",
+        "pct": 23.5
+      },
+      {
+        "hex": "#1F1D22",
+        "pct": 18.7
+      },
+      {
+        "hex": "#545955",
+        "pct": 10.1
+      },
+      {
+        "hex": "#141317",
+        "pct": 8.8
+      },
+      {
+        "hex": "#111012",
+        "pct": 8.1
+      },
+      {
+        "hex": "#131315",
+        "pct": 2.5
+      },
+      {
+        "hex": "#121317",
+        "pct": 1.1
+      }
+    ],
+    "hue_mix": {
+      "near-black": 65.1,
+      "grey/neutral": 18.1,
+      "blue/cobalt": 5.0,
+      "yellow": 4.8,
+      "red": 1.9,
+      "teal/cyan": 1.8,
+      "violet": 1.1,
+      "orange": 0.9,
+      "lime/acid": 0.7,
+      "magenta/pink": 0.3,
+      "green": 0.2
+    }
+  },
+  {
+    "file": "weapons-gear/bully-inspect-ranked.jpg",
+    "category": "weapons-gear",
+    "depicts": "Bully weapon inspect (S1 Ranked reward skin): a white/black weapon with graffiti in a white tiled corridor.",
+    "source_url": "https://press.bungie.com/blob/Bungie/2026/05/181814-c7946d0e/MAR_S1_Ranked_Rewards_Bully_Inspect_3840x2160.jpg",
+    "page_url": "https://press.bungie.com/Marathon-Season-1-Ranked-Rewards-59069",
+    "width": 3840,
+    "height": 2160,
+    "credit": "Bungie (official press kit, press.bungie.com)",
+    "palette": [
+      {
+        "hex": "#60B6DC",
+        "pct": 15.2
+      },
+      {
+        "hex": "#4D0E34",
+        "pct": 13.8
+      },
+      {
+        "hex": "#395D87",
+        "pct": 13.6
+      },
+      {
+        "hex": "#220F24",
+        "pct": 12.3
+      },
+      {
+        "hex": "#357EAF",
+        "pct": 11.7
+      },
+      {
+        "hex": "#A9C9DD",
+        "pct": 11.5
+      },
+      {
+        "hex": "#6A8AB0",
+        "pct": 11.4
+      },
+      {
+        "hex": "#393757",
+        "pct": 10.5
+      }
+    ],
+    "hue_mix": {
+      "blue/cobalt": 62.2,
+      "magenta/pink": 16.8,
+      "grey/neutral": 9.2,
+      "red": 4.3,
+      "teal/cyan": 3.0,
+      "violet": 2.6,
+      "near-black": 1.2,
+      "near-white": 0.9
+    }
+  },
+  {
+    "file": "weapons-gear/moll-peashooter-preorder-art.jpg",
+    "category": "weapons-gear",
+    "depicts": "MOLL \"Peashooter\" pre-order weapon art: a black weapon with a hot-pink graphic livery and lettering, motion-blurred.",
+    "source_url": "https://press.bungie.com/blob/Bungie/2026/01/190434-1c8b1f72/MOLL_PreOrderArt_Peashooter_01_full.png",
+    "page_url": "https://press.bungie.com/Marathon-pre-order-press-kit",
+    "width": 3840,
+    "height": 1909,
+    "credit": "Bungie (official press kit, press.bungie.com)",
+    "notes": "downscaled from 5736x2852; converted from PNG to JPG (q92)",
+    "palette": [
+      {
+        "hex": "#1B1B26",
+        "pct": 22.1
+      },
+      {
+        "hex": "#D8D9DF",
+        "pct": 17.3
+      },
+      {
+        "hex": "#171925",
+        "pct": 14.9
+      },
+      {
+        "hex": "#262543",
+        "pct": 12.5
+      },
+      {
+        "hex": "#674A79",
+        "pct": 12.3
+      },
+      {
+        "hex": "#111218",
+        "pct": 8.9
+      },
+      {
+        "hex": "#B1AEBF",
+        "pct": 7.8
+      },
+      {
+        "hex": "#4C1A44",
+        "pct": 4.3
+      }
+    ],
+    "hue_mix": {
+      "blue/cobalt": 47.2,
+      "magenta/pink": 14.5,
+      "grey/neutral": 13.7,
+      "near-white": 9.4,
+      "near-black": 9.4,
+      "violet": 4.6,
+      "red": 1.1,
+      "orange": 0.2
+    }
+  },
+  {
+    "file": "weapons-gear/pink-hand-weapon-s2-media.jpg",
+    "category": "weapons-gear",
+    "depicts": "First-person view: a pink-gloved hand holding a white/grey boxy weapon in a deep-blue corridor. Season 2 site media.",
+    "source_url": "https://images.contentstack.io/v3/assets/blt15f7b5c0d43ed112/bltc0a47bdfe8130b8b/6a1619a5bca38aa78a0fb2d4/S2-Media_Desktop_Slide-05.jpg",
+    "page_url": "https://www.marathonthegame.com/",
+    "width": 3840,
+    "height": 2160,
+    "credit": "Bungie (marathonthegame.com)",
+    "palette": [
+      {
+        "hex": "#01010C",
+        "pct": 20.0
+      },
+      {
+        "hex": "#010130",
+        "pct": 16.9
+      },
+      {
+        "hex": "#292A3F",
+        "pct": 13.5
+      },
+      {
+        "hex": "#1D182B",
+        "pct": 12.2
+      },
+      {
+        "hex": "#020222",
+        "pct": 11.9
+      },
+      {
+        "hex": "#09101F",
+        "pct": 11.7
+      },
+      {
+        "hex": "#5E586E",
+        "pct": 9.9
+      },
+      {
+        "hex": "#110412",
+        "pct": 4.0
+      }
+    ],
+    "hue_mix": {
+      "blue/cobalt": 51.7,
+      "near-black": 30.2,
+      "red": 6.1,
+      "grey/neutral": 4.3,
+      "teal/cyan": 3.1,
+      "violet": 1.6,
+      "green": 1.3,
+      "magenta/pink": 0.7,
+      "orange": 0.7,
+      "yellow": 0.4
+    }
+  },
+  {
+    "file": "weapons-gear/repeater-inspect-ranked.jpg",
+    "category": "weapons-gear",
+    "depicts": "Repeater weapon inspect (S1 Ranked reward): a white/cyan rifle held in a misty forest.",
+    "source_url": "https://press.bungie.com/blob/Bungie/2026/05/181814-c7946d0e/MAR_S1_Ranked_Rewards_Repeater_Inspect_3840x2160.jpg",
+    "page_url": "https://press.bungie.com/Marathon-Season-1-Ranked-Rewards-59069",
+    "width": 3840,
+    "height": 2160,
+    "credit": "Bungie (official press kit, press.bungie.com)",
+    "palette": [
+      {
+        "hex": "#7D8DA3",
+        "pct": 13.5
+      },
+      {
+        "hex": "#D6D5DE",
+        "pct": 13.3
+      },
+      {
+        "hex": "#0D1818",
+        "pct": 13.0
+      },
+      {
+        "hex": "#15282F",
+        "pct": 12.9
+      },
+      {
+        "hex": "#2F3A47",
+        "pct": 12.5
+      },
+      {
+        "hex": "#060D0C",
+        "pct": 12.4
+      },
+      {
+        "hex": "#A4B4C5",
+        "pct": 11.7
+      },
+      {
+        "hex": "#476D85",
+        "pct": 10.8
+      }
+    ],
+    "hue_mix": {
+      "blue/cobalt": 41.2,
+      "near-black": 18.7,
+      "grey/neutral": 16.4,
+      "near-white": 10.5,
+      "teal/cyan": 9.9,
+      "green": 2.6,
+      "red": 0.5,
+      "lime/acid": 0.1,
+      "orange": 0.0
+    }
+  },
+  {
+    "file": "weapons-gear/stryder-inspect-ranked.jpg",
+    "category": "weapons-gear",
+    "depicts": "Stryder weapon inspect (S1 Ranked reward): a white/blue SMG with red accents in a pale blue facility.",
+    "source_url": "https://press.bungie.com/blob/Bungie/2026/05/181814-c7946d0e/MAR_S1_Ranked_Rewards_Stryder_Inspect_3840x2160.jpg",
+    "page_url": "https://press.bungie.com/Marathon-Season-1-Ranked-Rewards-59069",
+    "width": 3840,
+    "height": 2160,
+    "credit": "Bungie (official press kit, press.bungie.com)",
+    "palette": [
+      {
+        "hex": "#97A2A6",
+        "pct": 15.3
+      },
+      {
+        "hex": "#6C787E",
+        "pct": 14.5
+      },
+      {
+        "hex": "#131416",
+        "pct": 14.1
+      },
+      {
+        "hex": "#706979",
+        "pct": 12.8
+      },
+      {
+        "hex": "#5A616D",
+        "pct": 12.8
+      },
+      {
+        "hex": "#82878B",
+        "pct": 11.7
+      },
+      {
+        "hex": "#BEBFC2",
+        "pct": 10.5
+      },
+      {
+        "hex": "#423E47",
+        "pct": 8.4
+      }
+    ],
+    "hue_mix": {
+      "grey/neutral": 71.2,
+      "blue/cobalt": 11.8,
+      "near-black": 7.9,
+      "magenta/pink": 2.2,
+      "teal/cyan": 2.1,
+      "violet": 1.9,
+      "red": 0.9,
+      "lime/acid": 0.8,
+      "near-white": 0.8,
+      "green": 0.2,
+      "orange": 0.2,
+      "yellow": 0.0
+    }
+  },
+  {
+    "file": "weapons-gear/vault-breaker-armory-glamour.jpg",
+    "category": "weapons-gear",
+    "depicts": "Armory weapon-skin glamour collage: four weapon renders in cobalt, magenta and acid yellow.",
+    "source_url": "https://press.bungie.com/blob/Bungie/2026/07/211703-ea1959c0/VB_Armory_Glamour_1920x1080.jpg",
+    "page_url": "https://press.bungie.com/Marathon-mid-Season-2-update-press-kit",
+    "width": 1920,
+    "height": 1080,
+    "credit": "Bungie (official press kit, press.bungie.com)",
+    "palette": [
+      {
+        "hex": "#213182",
+        "pct": 21.2
+      },
+      {
+        "hex": "#080A34",
+        "pct": 15.9
+      },
+      {
+        "hex": "#0C1058",
+        "pct": 14.3
+      },
+      {
+        "hex": "#AAB788",
+        "pct": 11.5
+      },
+      {
+        "hex": "#5C6782",
+        "pct": 11.4
+      },
+      {
+        "hex": "#351D41",
+        "pct": 9.5
+      },
+      {
+        "hex": "#141951",
+        "pct": 9.0
+      },
+      {
+        "hex": "#403C5B",
+        "pct": 7.3
+      }
+    ],
+    "hue_mix": {
+      "blue/cobalt": 66.2,
+      "yellow": 7.4,
+      "orange": 7.4,
+      "grey/neutral": 5.0,
+      "near-black": 4.6,
+      "red": 2.7,
+      "violet": 2.4,
+      "teal/cyan": 1.9,
+      "magenta/pink": 1.3,
+      "near-white": 0.6,
+      "green": 0.3,
+      "lime/acid": 0.2
+    }
+  },
+  {
+    "file": "logos-type/deluxe-edition-logo.png",
+    "category": "logos-type",
+    "depicts": "MARATHON DELUXE_EDITION lockup in lime (store asset).",
+    "source_url": "https://image.api.playstation.com/vulcan/ap/rnd/202604/1317/9c0e70161896461d28d079d705dfd40b99f341fe082b95eb.png",
+    "page_url": "https://www.playstation.com/en-us/games/marathon/",
+    "width": 1401,
+    "height": 573,
+    "credit": "Bungie (PlayStation Store / playstation.com media)",
+    "palette": [
+      {
+        "hex": "#BDFF00",
+        "pct": 64.7
+      },
+      {
+        "hex": "#BCFF00",
+        "pct": 9.8
+      },
+      {
+        "hex": "#C4FF00",
+        "pct": 7.7
+      },
+      {
+        "hex": "#C0FF00",
+        "pct": 7.0
+      },
+      {
+        "hex": "#BEFF00",
+        "pct": 5.3
+      },
+      {
+        "hex": "#C3FF00",
+        "pct": 3.7
+      },
+      {
+        "hex": "#C7FF00",
+        "pct": 1.5
+      },
+      {
+        "hex": "#BBFF00",
+        "pct": 0.3
+      }
+    ],
+    "hue_mix": {
+      "lime/acid": 100.0
+    }
+  },
+  {
+    "file": "logos-type/launch-gameplay-trailer-titlecard-yt.jpg",
+    "category": "logos-type",
+    "depicts": "Launch Gameplay Trailer thumbnail: lime vertical MARATHON on cobalt with micro-type and the emblem, over a yellow corridor gameplay frame.",
+    "source_url": "https://i.ytimg.com/vi/MXhQbF7TlbA/maxresdefault.jpg",
+    "page_url": "https://www.youtube.com/watch?v=MXhQbF7TlbA",
+    "width": 1280,
+    "height": 720,
+    "credit": "Bungie (official Marathon YouTube channel thumbnail)",
+    "palette": [
+      {
+        "hex": "#172369",
+        "pct": 16.7
+      },
+      {
+        "hex": "#E3E734",
+        "pct": 16.6
+      },
+      {
+        "hex": "#D8AD53",
+        "pct": 12.9
+      },
+      {
+        "hex": "#AA8A4A",
+        "pct": 12.7
+      },
+      {
+        "hex": "#602A0F",
+        "pct": 12.6
+      },
+      {
+        "hex": "#825D36",
+        "pct": 10.9
+      },
+      {
+        "hex": "#180E19",
+        "pct": 9.2
+      },
+      {
+        "hex": "#E7C74E",
+        "pct": 8.3
+      }
+    ],
+    "hue_mix": {
+      "orange": 52.0,
+      "yellow": 15.5,
+      "blue/cobalt": 14.5,
+      "lime/acid": 8.2,
+      "red": 3.8,
+      "near-black": 3.2,
+      "grey/neutral": 1.3,
+      "green": 0.7,
+      "violet": 0.5,
+      "magenta/pink": 0.2
+    }
+  },
+  {
+    "file": "logos-type/marathon-emblem-black.png",
+    "category": "logos-type",
+    "depicts": "The Marathon emblem (the broken-ring symbol, from the 1994 Marathon) in black on white.",
+    "source_url": "https://press.bungie.com/blob/Bungie/2025/04/121840-de277305/Marathon_Logo_WordMark_Black.png",
+    "page_url": "https://press.bungie.com/Marathon-Gameplay-Reveal-Press-Kit",
+    "width": 760,
+    "height": 760,
+    "credit": "Bungie (official press kit, press.bungie.com)",
+    "palette": [
+      {
+        "hex": "#FFFFFF",
+        "pct": 73.4
+      },
+      {
+        "hex": "#000000",
+        "pct": 24.5
+      },
+      {
+        "hex": "#515151",
+        "pct": 0.5
+      },
+      {
+        "hex": "#121212",
+        "pct": 0.5
+      },
+      {
+        "hex": "#919191",
+        "pct": 0.3
+      },
+      {
+        "hex": "#E3E3E3",
+        "pct": 0.3
+      },
+      {
+        "hex": "#C1C1C1",
+        "pct": 0.3
+      },
+      {
+        "hex": "#F6F6F6",
+        "pct": 0.2
+      }
+    ],
+    "hue_mix": {
+      "near-white": 72.1,
+      "near-black": 22.7,
+      "grey/neutral": 5.2
+    }
+  },
+  {
+    "file": "logos-type/marathon-emblem-lime.png",
+    "category": "logos-type",
+    "depicts": "Marathon emblem in black on a lime square.",
+    "source_url": "https://press.bungie.com/blob/Bungie/2025/04/121840-de277305/Marathon_Logo_WordMark_Green.png",
+    "page_url": "https://press.bungie.com/Marathon-Gameplay-Reveal-Press-Kit",
+    "width": 760,
+    "height": 760,
+    "credit": "Bungie (official press kit, press.bungie.com)",
+    "palette": [
+      {
+        "hex": "#C0FE04",
+        "pct": 71.8
+      },
+      {
+        "hex": "#000000",
+        "pct": 24.7
+      },
+      {
+        "hex": "#C6FF04",
+        "pct": 1.0
+      },
+      {
+        "hex": "#253101",
+        "pct": 0.7
+      },
+      {
+        "hex": "#C2FF04",
+        "pct": 0.6
+      },
+      {
+        "hex": "#7FA703",
+        "pct": 0.6
+      },
+      {
+        "hex": "#B3EB04",
+        "pct": 0.5
+      },
+      {
+        "hex": "#C0FF04",
+        "pct": 0.1
+      }
+    ],
+    "hue_mix": {
+      "lime/acid": 77.3,
+      "near-black": 22.7
+    }
+  },
+  {
+    "file": "logos-type/marathon-logo-complex-black.png",
+    "category": "logos-type",
+    "depicts": "Official MARATHON logo, complex version, black.",
+    "source_url": "https://press.bungie.com/blob/Bungie/2025/12/151707-4df346a8/MARATHON_LOGO_EN_COMPLEX_BLACK.png",
+    "page_url": "https://press.bungie.com/Marathon-December-2025-Press-Kit",
+    "width": 1920,
+    "height": 650,
+    "credit": "Bungie (official press kit, press.bungie.com)",
+    "palette": [
+      {
+        "hex": "#000000",
+        "pct": 100.0
+      }
+    ],
+    "hue_mix": {
+      "near-black": 100.0
+    }
+  },
+  {
+    "file": "logos-type/marathon-logo-complex-lime.png",
+    "category": "logos-type",
+    "depicts": "Official MARATHON logo, complex version, lime #CFFF04-like on transparent, with micro-type strip.",
+    "source_url": "https://press.bungie.com/blob/Bungie/2025/12/151707-4df346a8/MARATHON_LOGO_EN_COMPLEX.png",
+    "page_url": "https://press.bungie.com/Marathon-December-2025-Press-Kit",
+    "width": 1920,
+    "height": 650,
+    "credit": "Bungie (official press kit, press.bungie.com)",
+    "palette": [
+      {
+        "hex": "#C0FD04",
+        "pct": 61.7
+      },
+      {
+        "hex": "#C7FF04",
+        "pct": 11.7
+      },
+      {
+        "hex": "#C2FF04",
+        "pct": 9.2
+      },
+      {
+        "hex": "#BFFC04",
+        "pct": 7.6
+      },
+      {
+        "hex": "#C0FD03",
+        "pct": 5.0
+      },
+      {
+        "hex": "#C0FE04",
+        "pct": 2.6
+      },
+      {
+        "hex": "#C0FC04",
+        "pct": 2.2
+      },
+      {
+        "hex": "#C0FD05",
+        "pct": 0.0
+      }
+    ],
+    "hue_mix": {
+      "lime/acid": 100.0
+    }
+  },
+  {
+    "file": "logos-type/marathon-logo-complex-white.png",
+    "category": "logos-type",
+    "depicts": "Official MARATHON logo, complex version, white.",
+    "source_url": "https://press.bungie.com/blob/Bungie/2025/12/151707-4df346a8/MARATHON_LOGO_EN_COMPLEX_WHITE.png",
+    "page_url": "https://press.bungie.com/Marathon-December-2025-Press-Kit",
+    "width": 1920,
+    "height": 650,
+    "credit": "Bungie (official press kit, press.bungie.com)",
+    "palette": [
+      {
+        "hex": "#FFFFFF",
+        "pct": 100.0
+      }
+    ],
+    "hue_mix": {
+      "near-white": 100.0
+    }
+  },
+  {
+    "file": "logos-type/marathon-logo-simplified-lime.png",
+    "category": "logos-type",
+    "depicts": "Official MARATHON logo, simplified version (wordmark only), lime.",
+    "source_url": "https://press.bungie.com/blob/Bungie/2025/12/151707-4df346a8/MARATHON_LOGO_EN_SIMPLIFIED.png",
+    "page_url": "https://press.bungie.com/Marathon-December-2025-Press-Kit",
+    "width": 1920,
+    "height": 610,
+    "credit": "Bungie (official press kit, press.bungie.com)",
+    "palette": [
+      {
+        "hex": "#C0FD04",
+        "pct": 67.1
+      },
+      {
+        "hex": "#C7FF04",
+        "pct": 7.4
+      },
+      {
+        "hex": "#C2FF04",
+        "pct": 5.9
+      },
+      {
+        "hex": "#C5FF04",
+        "pct": 5.6
+      },
+      {
+        "hex": "#BFFC04",
+        "pct": 5.5
+      },
+      {
+        "hex": "#C0FC04",
+        "pct": 3.7
+      },
+      {
+        "hex": "#C0FE04",
+        "pct": 3.0
+      },
+      {
+        "hex": "#C0FD03",
+        "pct": 1.7
+      }
+    ],
+    "hue_mix": {
+      "lime/acid": 100.0
+    }
+  },
+  {
+    "file": "logos-type/nightfall-season2-logo-wide.png",
+    "category": "logos-type",
+    "depicts": "Season 2 lockup: MARATHON wordmark plus a \"NIGHTFALL\" lime bar, horizontal.",
+    "source_url": "https://images.contentstack.io/v3/assets/blt15f7b5c0d43ed112/bltc5ffafb0477b5d40/6a6bb4193931bcd28628cf91/Nightfall_Logo_Wide_Custom.png",
+    "page_url": "https://www.marathonthegame.com/",
+    "width": 2200,
+    "height": 191,
+    "credit": "Bungie (marathonthegame.com)",
+    "palette": [
+      {
+        "hex": "#C1FD05",
+        "pct": 30.6
+      },
+      {
+        "hex": "#C0FC05",
+        "pct": 15.3
+      },
+      {
+        "hex": "#C4FF05",
+        "pct": 14.4
+      },
+      {
+        "hex": "#CAFF05",
+        "pct": 10.6
+      },
+      {
+        "hex": "#C1FC05",
+        "pct": 10.4
+      },
+      {
+        "hex": "#C8FF05",
+        "pct": 10.2
+      },
+      {
+        "hex": "#C1FE05",
+        "pct": 4.3
+      },
+      {
+        "hex": "#C1FD04",
+        "pct": 4.3
+      }
+    ],
+    "hue_mix": {
+      "lime/acid": 100.0
+    }
+  },
+  {
+    "file": "logos-type/server-slam-open-preview-weekend.png",
+    "category": "logos-type",
+    "depicts": "Server Slam \"OPEN_PREVIEW WEEKEND* FEB 26 - MAR 2\" lime-on-black type poster with a vertical MARATHON band.",
+    "source_url": "https://press.bungie.com/blob/Bungie/2026/02/122230-fc820db0/Marathon_Server_Slam.png",
+    "page_url": "https://press.bungie.com/State-of-Play-February-2026-press-kit---Server-Slam-and-PlayStation-Pl",
+    "width": 3840,
+    "height": 2160,
+    "credit": "Bungie (official press kit, press.bungie.com)",
+    "palette": [
+      {
+        "hex": "#000000",
+        "pct": 78.5
+      },
+      {
+        "hex": "#4D6602",
+        "pct": 4.1
+      },
+      {
+        "hex": "#0F1300",
+        "pct": 3.9
+      },
+      {
+        "hex": "#C3FF04",
+        "pct": 3.3
+      },
+      {
+        "hex": "#C8FF04",
+        "pct": 3.2
+      },
+      {
+        "hex": "#97C803",
+        "pct": 3.0
+      },
+      {
+        "hex": "#BBF704",
+        "pct": 2.1
+      },
+      {
+        "hex": "#010000",
+        "pct": 2.0
+      }
+    ],
+    "hue_mix": {
+      "near-black": 57.8,
+      "lime/acid": 42.2
+    }
+  },
+  {
+    "file": "logos-type/vault-breaker-header.jpg",
+    "category": "logos-type",
+    "depicts": "\"VAULT_BREAKER\" header type in cyan boxed letters over a blue night scene (Experimental PvE mode).",
+    "source_url": "https://press.bungie.com/blob/Bungie/2026/07/211703-ea1959c0/VB_Header_Logo_1920x1080.jpg",
+    "page_url": "https://press.bungie.com/Marathon-mid-Season-2-update-press-kit",
+    "width": 1920,
+    "height": 1080,
+    "credit": "Bungie (official press kit, press.bungie.com)",
+    "palette": [
+      {
+        "hex": "#4C60AF",
+        "pct": 18.0
+      },
+      {
+        "hex": "#033080",
+        "pct": 16.2
+      },
+      {
+        "hex": "#01124D",
+        "pct": 16.0
+      },
+      {
+        "hex": "#01062C",
+        "pct": 14.8
+      },
+      {
+        "hex": "#02072D",
+        "pct": 12.0
+      },
+      {
+        "hex": "#0E0D37",
+        "pct": 8.3
+      },
+      {
+        "hex": "#333A83",
+        "pct": 7.4
+      },
+      {
+        "hex": "#3FAED9",
+        "pct": 7.2
+      }
+    ],
+    "hue_mix": {
+      "blue/cobalt": 79.2,
+      "teal/cyan": 6.2,
+      "violet": 5.3,
+      "near-black": 5.1,
+      "magenta/pink": 3.9,
+      "red": 0.1,
+      "grey/neutral": 0.0
+    }
+  },
+  {
+    "file": "misc/collectors-edition-hero.jpg",
+    "category": "misc",
+    "depicts": "Collector's Edition hero: a Thief statue on a marsh base, a box with an anatomical lattice figure, prints, and a plush worm on white.",
+    "source_url": "https://press.bungie.com/blob/Bungie/2026/01/190434-15a5a171/Marathon-CE-Hero-Static-1920x1080.jpg",
+    "page_url": "https://press.bungie.com/Marathon-pre-order-press-kit",
+    "width": 1920,
+    "height": 1080,
+    "credit": "Bungie (official press kit, press.bungie.com)",
+    "palette": [
+      {
+        "hex": "#D5DCE5",
+        "pct": 19.7
+      },
+      {
+        "hex": "#C6CDD4",
+        "pct": 15.8
+      },
+      {
+        "hex": "#293338",
+        "pct": 12.7
+      },
+      {
+        "hex": "#CDD5D9",
+        "pct": 12.6
+      },
+      {
+        "hex": "#717E7C",
+        "pct": 10.9
+      },
+      {
+        "hex": "#B0BDB8",
+        "pct": 9.6
+      },
+      {
+        "hex": "#DEE3E9",
+        "pct": 9.6
+      },
+      {
+        "hex": "#D1DBE5",
+        "pct": 9.1
+      }
+    ],
+    "hue_mix": {
+      "near-white": 45.3,
+      "grey/neutral": 41.2,
+      "blue/cobalt": 4.4,
+      "green": 3.0,
+      "teal/cyan": 2.9,
+      "lime/acid": 1.2,
+      "near-black": 1.0,
+      "magenta/pink": 0.5,
+      "red": 0.3,
+      "violet": 0.1,
+      "yellow": 0.1,
+      "orange": 0.0
+    }
+  },
+  {
+    "file": "misc/new-future-beyond-the-sun-orbit-yt.jpg",
+    "category": "misc",
+    "depicts": "\"A New Future Beyond the Sun\" in-world ad thumbnail: runners/astronauts in orbit above Tau Ceti IV.",
+    "source_url": "https://i.ytimg.com/vi/yYJAQkzSCvA/maxresdefault.jpg",
+    "page_url": "https://www.youtube.com/watch?v=yYJAQkzSCvA",
+    "width": 1280,
+    "height": 720,
+    "credit": "Bungie (official Marathon YouTube channel thumbnail)",
+    "palette": [
+      {
+        "hex": "#000000",
+        "pct": 23.7
+      },
+      {
+        "hex": "#193356",
+        "pct": 13.9
+      },
+      {
+        "hex": "#2C3859",
+        "pct": 12.9
+      },
+      {
+        "hex": "#34587A",
+        "pct": 12.3
+      },
+      {
+        "hex": "#0F1F3C",
+        "pct": 11.3
+      },
+      {
+        "hex": "#95A5B7",
+        "pct": 11.2
+      },
+      {
+        "hex": "#01132F",
+        "pct": 10.0
+      },
+      {
+        "hex": "#00112D",
+        "pct": 4.7
+      }
+    ],
+    "hue_mix": {
+      "blue/cobalt": 67.3,
+      "near-black": 22.7,
+      "grey/neutral": 6.0,
+      "violet": 1.4,
+      "teal/cyan": 1.2,
+      "magenta/pink": 0.7,
+      "red": 0.4,
+      "near-white": 0.3
+    }
+  },
+  {
+    "file": "misc/reveal-cinematic-02.jpg",
+    "category": "misc",
+    "depicts": "Reveal cinematic still: a runner with a yellow pixel-glyph helmet and a pink cyber-hand in a teal/yellow pod.",
+    "source_url": "https://press.bungie.com/blob/Bungie/2025/04/121839-d5eaf4db/2025_Marathon__Reveal_Cinematic_LARGE_03.jpg",
+    "page_url": "https://press.bungie.com/Marathon-Gameplay-Reveal-Press-Kit",
+    "width": 3840,
+    "height": 1920,
+    "credit": "Bungie (official press kit, press.bungie.com)",
+    "palette": [
+      {
+        "hex": "#02504A",
+        "pct": 18.9
+      },
+      {
+        "hex": "#010A07",
+        "pct": 16.9
+      },
+      {
+        "hex": "#022F2E",
+        "pct": 15.0
+      },
+      {
+        "hex": "#1A6B51",
+        "pct": 12.5
+      },
+      {
+        "hex": "#71A461",
+        "pct": 10.8
+      },
+      {
+        "hex": "#09251F",
+        "pct": 10.0
+      },
+      {
+        "hex": "#2C5243",
+        "pct": 8.1
+      },
+      {
+        "hex": "#482228",
+        "pct": 7.7
+      }
+    ],
+    "hue_mix": {
+      "teal/cyan": 52.7,
+      "near-black": 14.9,
+      "green": 10.7,
+      "red": 6.5,
+      "lime/acid": 5.8,
+      "yellow": 4.6,
+      "blue/cobalt": 1.6,
+      "magenta/pink": 1.2,
+      "orange": 1.1,
+      "grey/neutral": 0.6,
+      "violet": 0.3,
+      "near-white": 0.1
+    }
+  },
+  {
+    "file": "misc/reveal-cinematic-03.jpg",
+    "category": "misc",
+    "depicts": "Reveal cinematic still: a green-jacketed runner facing a holographic teal face in a data corridor.",
+    "source_url": "https://press.bungie.com/blob/Bungie/2025/04/121839-d5eaf4db/2025_Marathon__Reveal_Cinematic_LARGE_05.jpg",
+    "page_url": "https://press.bungie.com/Marathon-Gameplay-Reveal-Press-Kit",
+    "width": 3840,
+    "height": 1920,
+    "credit": "Bungie (official press kit, press.bungie.com)",
+    "palette": [
+      {
+        "hex": "#014946",
+        "pct": 14.4
+      },
+      {
+        "hex": "#06362E",
+        "pct": 14.2
+      },
+      {
+        "hex": "#020E0B",
+        "pct": 13.0
+      },
+      {
+        "hex": "#010403",
+        "pct": 12.6
+      },
+      {
+        "hex": "#6BD8A7",
+        "pct": 12.0
+      },
+      {
+        "hex": "#041F19",
+        "pct": 11.6
+      },
+      {
+        "hex": "#07493F",
+        "pct": 11.5
+      },
+      {
+        "hex": "#24755B",
+        "pct": 10.8
+      }
+    ],
+    "hue_mix": {
+      "teal/cyan": 56.0,
+      "near-black": 27.7,
+      "green": 13.2,
+      "lime/acid": 1.1,
+      "blue/cobalt": 0.9,
+      "yellow": 0.7,
+      "grey/neutral": 0.3,
+      "near-white": 0.1
+    }
+  },
+  {
+    "file": "misc/reveal-cinematic-05.jpg",
+    "category": "misc",
+    "depicts": "Reveal cinematic still: close-up of a pale runner face with orange eyes and a headset.",
+    "source_url": "https://press.bungie.com/blob/Bungie/2025/04/121839-d5eaf4db/2025_Marathon__Reveal_Cinematic_LARGE_08.jpg",
+    "page_url": "https://press.bungie.com/Marathon-Gameplay-Reveal-Press-Kit",
+    "width": 3840,
+    "height": 1920,
+    "credit": "Bungie (official press kit, press.bungie.com)",
+    "palette": [
+      {
+        "hex": "#C4BC76",
+        "pct": 18.5
+      },
+      {
+        "hex": "#071917",
+        "pct": 14.3
+      },
+      {
+        "hex": "#465D4C",
+        "pct": 13.9
+      },
+      {
+        "hex": "#040A09",
+        "pct": 13.3
+      },
+      {
+        "hex": "#162922",
+        "pct": 11.5
+      },
+      {
+        "hex": "#32301E",
+        "pct": 10.6
+      },
+      {
+        "hex": "#D0CC83",
+        "pct": 10.0
+      },
+      {
+        "hex": "#928655",
+        "pct": 7.9
+      }
+    ],
+    "hue_mix": {
+      "yellow": 36.3,
+      "near-black": 24.0,
+      "teal/cyan": 15.2,
+      "orange": 9.3,
+      "green": 7.5,
+      "lime/acid": 6.8,
+      "grey/neutral": 0.7,
+      "red": 0.1
+    }
+  }
+]

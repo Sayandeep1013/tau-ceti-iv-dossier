@@ -1,0 +1,5 @@
+{
+  "_readme": "Drop an image in this folder and name it here, e.g. \"destroyer\": \"destroyer.jpg\". The dossier dithers it into the shell's palette and damages it like the procedural renders.",
+  "destroyer": null, "vandal": null, "thief": null, "triage": null,
+  "recon": null, "assassin": null, "rook": null, "sentinel": null
+}

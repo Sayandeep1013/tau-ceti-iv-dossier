@@ -1,0 +1,16 @@
+# build + tooling caches
+tools/.cache/
+__pycache__/
+.playwright-mcp/
+dist/
+
+# official full-resolution masters stay local (credits/manifests are kept; the site serves assets/img derivatives)
+assets/official/**/*.jpg
+assets/official/**/*.jpeg
+assets/official/**/*.png
+assets/official/**/*.gif
+assets/official/**/*.webp
+assets/official/**/*.svg
+
+# third-party captures gathered during research (reel frames, scraped threads)
+docs/research/sources/

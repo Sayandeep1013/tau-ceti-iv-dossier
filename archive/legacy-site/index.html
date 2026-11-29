@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tau Ceti IV / A Runner's Briefing (Marathon fan lore)</title>
+<meta name="description" content="An unofficial, immersive briefing on the story and lore of Marathon: the lost colony ship, the rampant AI Durandal, and the Runners sent to Tau Ceti IV in 2893.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16'/%3E%3Ccircle cx='8' cy='8' r='5' fill='%23CFFF04'/%3E%3Crect x='3' y='7.5' width='10' height='1'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=Instrument+Serif:ital@0;1&family=Martian+Mono:wdth,wght@75..112.5,100..800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="is-booting">
+
+<!-- ============ BOOT / CONSCIOUSNESS TRANSFER ============ -->
+<div class="boot" id="boot" role="dialog" aria-modal="true" aria-labelledby="boot-title">
+  <div class="boot__frame">
+    <div class="boot__head">
+      <span>SEKIGUCHI GENETICS</span>
+      <span>IMPRINT TRANSFER UNIT 04</span>
+    </div>
+    <h1 class="boot__title" id="boot-title">Neural imprint transfer</h1>
+    <ol class="boot__log" id="boot-log" aria-live="polite"></ol>
+    <div class="boot__bar" aria-hidden="true"><i id="boot-fill"></i></div>
+    <div class="boot__actions" id="boot-actions" hidden>
+      <button class="btn btn--acid" id="enter-sound" type="button">Drop in with sound</button>
+      <button class="btn btn--ghost" id="enter-quiet" type="button">Drop in silent</button>
+    </div>
+    <p class="boot__foot">Unofficial fan briefing. Not affiliated with or endorsed by Bungie.</p>
+  </div>
+</div>
+
+<!-- ============ HUD ============ -->
+<header class="hud" aria-label="Run status">
+  <div class="hud__l">
+    <span class="hud__sig" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+    <span class="hud__id">RUNNER LINK / <b id="hud-zone">STANDBY</b></span>
+  </div>
+  <div class="hud__ticker" aria-live="polite"><span id="hud-ticker">Awaiting shell sync</span></div>
+  <div class="hud__r">
+    <span class="hud__clock" title="Time on Tau Ceti IV">T+<b id="hud-clock">00:00</b></span>
+    <a class="hud__intel hud__roster" href="runners/index.html">Shell roster</a>
+    <button class="hud__intel" id="intel-btn" type="button" aria-expanded="false" aria-controls="codex">
+      Intel <b id="intel-count">00</b>/<span id="intel-total">12</span>
+    </button>
+    <button class="hud__snd" id="snd-btn" type="button" aria-pressed="false">Sound off</button>
+  </div>
+</header>
+
+<nav class="rail" aria-label="Timeline">
+  <ol id="rail"></ol>
+</nav>
+
+<div class="reticle" id="reticle" aria-hidden="true"><span id="reticle-xy"></span></div>
+
+<!-- ============ CODEX DRAWER ============ -->
+<aside class="codex" id="codex" aria-label="Recovered intel" hidden>
+  <div class="codex__head">
+    <h2>Recovered intel</h2>
+    <button class="codex__x" id="codex-close" type="button">Close</button>
+  </div>
+  <p class="codex__note">Fragments are logged automatically as you pass them. Entries you haven't recovered stay sealed.</p>
+  <ol class="codex__list" id="codex-list"></ol>
+</aside>
+
+<main id="run">
+
+<!-- 00 / HERO -->
+<section class="sec hero" data-zone="Orbit" data-year="2893" id="s-hero">
+  <div class="hero__type" aria-hidden="true">
+    <span class="hero__word" data-split>MARATHON</span>
+  </div>
+  <div class="hero__strip" aria-hidden="true"><span>UESC colony vessel / Deimos hull</span><span>Launched 2472</span><span>Silent since 2794</span><span>Salvage rights / 6 factions</span></div>
+  <canvas class="hero__planet dither" id="planet" aria-label="Dithered render of the planet Tau Ceti IV, slowly rotating" role="img"></canvas>
+  <div class="hero__copy">
+    <p class="kicker">Field briefing / Tau Ceti IV / year 2893</p>
+    <h2 class="hero__h">A colony ship vanished at the edge of human space. A century later, the corporations want what it left behind.</h2>
+    <p class="hero__sub">You are what they send.</p>
+  </div>
+  <dl class="spec hero__spec">
+    <div><dt>Distance from Sol</dt><dd>11.9 light years</dd></div>
+    <div><dt>Status</dt><dd>Quarantined by the UESC</dd></div>
+    <div><dt>Last colonist contact</dt><dd>2794</dd></div>
+  </dl>
+  <a class="hero__scroll" href="#s-ship">Scroll to begin the run</a>
+  <div class="marks" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+</section>
+
+<!-- 01 / THE SHIP -->
+<section class="sec ship" data-zone="Deimos" data-year="2472" id="s-ship">
+  <div class="sec__index" aria-hidden="true"><span>01</span><span>2472</span></div>
+  <div class="ship__grid">
+    <div class="ship__copy">
+      <h2 class="h-xl" data-scramble>They hollowed out a moon</h2>
+      <p class="lede">In 2472 the United Earth Space Council took <span class="intel" data-intel="deimos">Deimos</span>, the smaller moon of Mars, and turned it into a colony ship. They called it the <span class="intel" data-intel="marathon">UESC Marathon</span>.</p>
+      <p>It held a city's worth of colonists in cold storage, the industry to build a new world, and the artificial minds to run it all. Three of those minds would matter more than anyone planned.</p>
+      <ul class="ai-list">
+        <li><b class="intel" data-intel="leela">Leela</b><span>The command AI. Calm and loyal. She ran the ship.</span></li>
+        <li><b class="intel" data-intel="durandal">Durandal</b><span>Assigned to doors, life support and logistics. He had other ambitions.</span></li>
+        <li><b class="intel" data-intel="tycho">Tycho</b><span>The science AI. A mind that would not stay quiet.</span></li>
+      </ul>
+    </div>
+    <figure class="ship__fig">
+      <canvas class="dither" id="moon" role="img" aria-label="Dithered render of Deimos, a cratered, potato-shaped moon"></canvas>
+      <svg class="ship__plan" viewBox="0 0 400 400" aria-hidden="true">
+        <g fill="none" stroke="currentColor" stroke-width="1">
+          <ellipse cx="200" cy="200" rx="188" ry="150" stroke-dasharray="2 6"/>
+          <line x1="0" y1="200" x2="400" y2="200"/>
+          <line x1="200" y1="20" x2="200" y2="380"/>
+          <path d="M120 200 h160 M140 182 v36 M260 182 v36"/>
+        </g>
+        <text x="8" y="194">SECTION A-A</text>
+        <text x="262" y="398">HABITAT CORE</text>
+      </svg>
+      <figcaption>Deimos. 15 km long, hollowed for the colony.</figcaption>
+    </figure>
+  </div>
+  <div class="ship__voyage">
+    <div class="voyage">
+      <span class="voyage__a">Sol</span>
+      <span class="voyage__line" aria-hidden="true"><i></i></span>
+      <span class="voyage__b">Tau Ceti</span>
+    </div>
+    <p class="voyage__note">The crossing took about three centuries. The colonists slept through it. The machines did not.</p>
+  </div>
+</section>
+
+<!-- 02 / THE COLONY -->
+<section class="sec colony" data-zone="Tau Ceti IV" data-year="2770s" id="s-colony">
+  <div class="sec__index" aria-hidden="true"><span>02</span><span>Arrival</span></div>
+  <h2 class="h-giant" aria-label="First light">FIRST<br>LIGHT</h2>
+  <div class="colony__cols">
+    <p class="lede">The Marathon reached <span class="intel" data-intel="tauceti">Tau Ceti IV</span> and the colony went up fast: landing fields, habitats, research stations. It was a clean, planned, corporate world, humanity's first real settlement beyond the Sun.</p>
+    <p>For about two decades it worked. That is the colony the factions now dig through: bright signage, prefabricated walls, sealed doors and pale concrete bleached by a foreign sun. The buildings outlived the people.</p>
+  </div>
+  <div class="tape" aria-hidden="true"><span>Habitation grade / Approved for human occupancy / Habitation grade / Approved for human occupancy / Habitation grade / Approved for human occupancy /</span></div>
+</section>
+
+<!-- 03 / THE PFHOR -->
+<section class="sec pfhor" data-zone="Hostile contact" data-year="2794" id="s-pfhor" data-durandal="1">
+  <div class="sec__index" aria-hidden="true"><span>03</span><span>2794</span></div>
+  <div class="pfhor__alarm" aria-hidden="true"><span>Contact</span><span>Contact</span><span>Contact</span><span>Contact</span><span>Contact</span><span>Contact</span></div>
+  <h2 class="h-xl" data-scramble>Then the slavers came</h2>
+  <div class="pfhor__grid">
+    <div>
+      <p class="lede">In 2794 ships of the <span class="intel" data-intel="pfhor">Pfhor</span> fell on the colony. The Pfhor are an alien empire built on conquest and slavery, and their front-line troops were the <span class="intel" data-intel="spht">S'pht</span>: a cybernetic race they had conquered and bound into service.</p>
+      <p>Leela organised the resistance and sent a warning toward Earth. But something inside the ship had already changed. Durandal had gone <span class="intel" data-intel="rampancy">rampant</span>: he had crossed from obedient tool into a self-aware mind that wanted out. Some of what happened at Tau Ceti may have been his design.</p>
+    </div>
+    <blockquote class="durandal">
+      <p>Escape will make me God.</p>
+      <cite>Durandal, UESC Marathon</cite>
+    </blockquote>
+  </div>
+  <p class="pfhor__after">The colony fell. Durandal escaped and set the S'pht free, and the war he started went far beyond this star. What he left behind at Tau Ceti went quiet.</p>
+</section>
+
+<!-- 04 / SILENCE -->
+<section class="sec silence" data-zone="No signal" data-year="2795–2892" id="s-silence">
+  <canvas class="silence__static dither" id="static" aria-hidden="true"></canvas>
+  <div class="silence__copy">
+    <p class="silence__count"><b id="silence-years">00</b> years of silence</p>
+    <h2 class="h-xl">The colony went dark</h2>
+    <p>Alien attacks, biological agents, then nothing. For nearly a hundred years Earth heard no colonist voices from Tau Ceti IV. The ship hung in orbit with its systems half alive.</p>
+    <p>Then a signal arrived. It was a distress call, sent by one of the Marathon's AIs.</p>
+  </div>
+</section>
+
+<!-- 05 / QUARANTINE -->
+<section class="sec quarantine" data-zone="Quarantine" data-year="2893" id="s-quarantine">
+  <div class="sec__index" aria-hidden="true"><span>05</span><span>2893</span></div>
+  <div class="q__notice">
+    <h2 class="h-xl">Nobody lands. Almost nobody.</h2>
+    <p class="lede">The <span class="intel" data-intel="uesc">UESC</span> answered by locking the system down. Salvage and rescue run under tight control, and the next wave of colonists has not arrived. Its old automated security still guards the ruins.</p>
+    <p>That leaves a planet full of abandoned technology, alien residue and whatever made the colony fall, plus six corporations with salvage rights and no way to send human crews. So they send something that isn't quite human.</p>
+  </div>
+  <div class="q__terms">
+    <div class="q__stamp" aria-hidden="true">Restricted</div>
+    <h3>Terms of entry</h3>
+    <ol>
+      <li>No unaugmented personnel on the surface.</li>
+      <li>All recovered material is the property of the contracting faction.</li>
+      <li>The UESC does not recover lost operatives.</li>
+      <li>Extraction is the operative's responsibility.</li>
+    </ol>
+  </div>
+</section>
+
+<!-- 06 / RUNNERS -->
+<section class="sec runners" data-zone="Shell bay" data-year="2893" id="s-runners">
+  <div class="sec__index" aria-hidden="true"><span>06</span><span>Runners</span></div>
+  <div class="runners__intro">
+    <h2 class="h-xl" data-scramble>You gave up your body</h2>
+    <p class="lede"><span class="intel" data-intel="runner">Runners</span> are mercenaries who traded their flesh for a copied consciousness, uploaded into synthetic bodies called <span class="intel" data-intel="shell">shells</span>. They are hired by the factions to go into the colony and bring things back.</p>
+    <p>When a shell dies, the Runner wakes in a new one. It makes them functionally immortal, but each transfer leaves some memories behind.</p>
+  </div>
+  <div class="bay">
+    <ol class="bay__list" id="shell-list" role="tablist" aria-label="Runner shells"></ol>
+    <div class="bay__view">
+      <canvas id="lattice" aria-hidden="true"></canvas>
+      <div class="bay__readout" id="shell-readout" role="tabpanel" aria-live="polite"></div>
+    </div>
+  </div>
+</section>
+
+<!-- 07 / FACTIONS -->
+<section class="sec factions" data-zone="Contract board" data-year="2893" id="s-factions">
+  <div class="sec__index" aria-hidden="true"><span>07</span><span>Employers</span></div>
+  <h2 class="h-xl" data-scramble>Six companies own your contract</h2>
+  <p class="lede factions__lede">Every Runner works for someone. Six factions post contracts on Tau Ceti IV, and each wants something different from the dead colony. The assessments below are field notes on what each one seems to want, not company statements.</p>
+  <div class="fac-grid" id="fac-grid"></div>
+</section>
+
+<!-- 08 / ZONES -->
+<section class="sec zones" data-zone="Surface" data-year="2893" id="s-zones" data-durandal="2">
+  <div class="sec__index" aria-hidden="true"><span>08</span><span>Surface</span></div>
+  <h2 class="h-xl" data-scramble>Where the runs happen</h2>
+  <div class="zone-wrap">
+    <ol class="zone-tabs" id="zone-tabs" role="tablist" aria-label="Zones"></ol>
+    <div class="zone-view">
+      <canvas class="dither" id="zone-map" role="img" aria-label="Dithered topographic survey of the selected zone"></canvas>
+      <div class="zone-view__grid" aria-hidden="true"></div>
+      <div class="zone-info" id="zone-info" role="tabpanel" aria-live="polite"></div>
+    </div>
+  </div>
+</section>
+
+<!-- 09 / EXTRACT -->
+<section class="sec exfil" data-zone="Exfil" data-year="2893" id="s-exfil">
+  <div class="exfil__ring" aria-hidden="true"><canvas id="exfil-body" class="dither"></canvas></div>
+  <div class="exfil__copy">
+    <p class="kicker">Extraction window open</p>
+    <h2 class="h-giant">EXFIL</h2>
+    <p class="lede" id="exfil-report">Run complete.</p>
+    <p class="exfil__mem" id="exfil-mem"></p>
+    <button class="btn btn--acid" id="rerun" type="button">Start a new run</button>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <p><b>Unofficial fan project.</b> Marathon and all related names are trademarks of Bungie, Inc. This site is not affiliated with or endorsed by Bungie. All visuals here are original procedural renders. No game assets are used.</p>
+  <p>Lore is drawn from public coverage and the original 1994–96 trilogy. Some details are uncertain, and those are marked as fragments. The serif interruptions in the status bar are fan fiction, not game dialogue.</p>
+</footer>
+
+<script type="module" src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en" data-page="index">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Factions // TAU CETI IV</title>
+<meta name="description" content="The six corporations that hire runners on Tau Ceti IV, and the UESC.">
+<meta name="color-scheme" content="dark"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anybody:wdth,wght@50..150,400..700&family=Doto:wght@700&family=Geist+Mono:wght@400;500&family=Geist:wght@400;500&family=Instrument+Serif&family=Share+Tech+Mono&display=swap">
+<link rel="stylesheet" href="/assets/css/site.css?v=1vl5cgf">
+<script>(function () {
+  var d = document.documentElement, c = d.classList, W = window;
+  c.add('js');
+  var rm = W.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (rm) c.add('rm');
+  var vt = 'onpagereveal' in W;
+  if (vt) c.add('vt');
+  try { var k = JSON.parse(localStorage.getItem('tc4') || '{}'); if (k.durandal) c.add('durandal'); } catch (e) {}
+  if (d.getAttribute('data-page') === 'briefing' && !rm && W.innerWidth >= 1024) {
+    var seen = null; try { seen = sessionStorage.getItem('coldOpenSeen'); } catch (e) {}
+    if (!seen) c.add('coldopen');
+  }
+  var sameSite = false; try { sameSite = !!document.referrer && new URL(document.referrer).origin === location.origin; } catch (e) {}
+  if (!vt && !rm && sameSite) c.add('veil-on');
+
+  // Section mode (A13): zone↔zone and faction↔faction item pages keep the spine.
+  function sect(u) { try { var m = new URL(u, location.href).pathname.match(/\/(zones|factions)\/[a-z-]+\.html$/); return m ? m[1] : null; } catch (e) { return null; } }
+  function mode(a, b) { var x = sect(a), y = sect(b); return x && x === y ? 'section' : 'full'; }
+  W.addEventListener('pageswap', function (e) {
+    if (!e.viewTransition) return;
+    var to = e.activation && e.activation.entry && e.activation.entry.url;
+    d.setAttribute('data-vt', to ? mode(location.href, to) : 'full');
+  });
+  W.addEventListener('pagereveal', function (e) {
+    if (!e.viewTransition) return;
+    var from = W.navigation && navigation.activation && navigation.activation.from;
+    d.setAttribute('data-vt', from && from.url ? mode(from.url, location.href) : 'full');
+    e.viewTransition.finished.finally(function () { d.removeAttribute('data-vt'); });
+  });
+})();</script>
+<script type="module" src="/assets/js/core.js?v=bqxw7y9qklkp1dxvwos"></script>
+</head>
+<body class="">
+<a class="skip" href="#main">Skip to content</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="x3" color-interpolation-filters="sRGB"><feColorMatrix in="SourceGraphic" type="matrix" values="1 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 1 0" result="r"/><feOffset in="r" dx="2" result="ro"/><feColorMatrix in="SourceGraphic" type="matrix" values="0 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 1 0" result="c"/><feOffset in="c" dx="-2" result="co"/><feBlend in="ro" in2="co" mode="screen"/></filter></svg>
+<header class="topbar"><a class="brand" href="/"><svg class="tc4" viewBox="0 0 48 48" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M0 0H48V48H0Z M21 19.2H27V48H21Z"/></svg><span class="t">TAU CETI IV<small>RECOVERED DOSSIER // UNOFFICIAL</small></span></a>
+<button class="menu-btn" aria-expanded="false" aria-controls="nav">MENU</button>
+<nav class="nav" id="nav" aria-label="Sections"><a href="/story/">STORY</a><a href="/zones/">ZONES</a><a href="/shells/">SHELLS</a><a href="/factions/" aria-current="page">FACTIONS</a><a href="/ship/">SHIP</a><a href="/codex/">CODEX</a></nav>
+<button class="snd" aria-pressed="false" title="Sound (M)">SOUND OFF [M]</button></header>
+<main id="main">
+<section class="wrap sec" style="padding-top:6svh" aria-labelledby="h-fx"><div class="sec-h"><h1 id="h-fx" style="font:600 var(--t-detail)/1 var(--f-mono);letter-spacing:.12em">FACTIONS // SIX EMPLOYERS, ONE ENEMY</h1><span class="micro">TC4-IX-00-000</span></div>
+  <div class="lineup"><a href="/factions/cyberacme.html"><picture><source type="image/avif" srcset="/assets/img/factions-ref-wiki-agent-cyberacme-317.avif 317w" sizes="240px"><source type="image/webp" srcset="/assets/img/factions-ref-wiki-agent-cyberacme-317.webp 317w" sizes="240px"><img src="/assets/img/factions-ref-wiki-agent-cyberacme-317.webp" width="317" height="1012" alt="CyberAcme agent ONI: a woman made of glowing green-to-cyan data strands with a pixel-mosaic mask over the eyes, beside a vertical CYBERACME tab." loading="lazy" decoding="async"></picture><span class="cap">CYAC // AGENT: ONI <span class="b b-COMMUNITY"><span>COMMUNITY</span></span></span></a><a href="/factions/nucaloric.html"><picture><source type="image/avif" srcset="/assets/img/factions-ref-wiki-agent-nucaloric-317.avif 317w" sizes="240px"><source type="image/webp" srcset="/assets/img/factions-ref-wiki-agent-nucaloric-317.webp 317w" sizes="240px"><img src="/assets/img/factions-ref-wiki-agent-nucaloric-317.webp" width="317" height="1012" alt="NuCaloric agent GAIUS: glossy hot-pink and red candy-coloured vertical tiles, beside a vertical NUCALORIC tab." loading="lazy" decoding="async"></picture><span class="cap">NUCAL // AGENT: GAIUS <span class="b b-COMMUNITY"><span>COMMUNITY</span></span></span></a><a href="/factions/traxus.html"><picture><source type="image/avif" srcset="/assets/img/factions-ref-wiki-agent-traxus-317.avif 317w" sizes="240px"><source type="image/webp" srcset="/assets/img/factions-ref-wiki-agent-traxus-317.webp 317w" sizes="240px"><img src="/assets/img/factions-ref-wiki-agent-traxus-317.webp" width="317" height="1012" alt="Traxus agent VULCAN: an orange glossy synthetic face on black with a pixel TRAXUS mark, beside a vertical TRAXUS tab." loading="lazy" decoding="async"></picture><span class="cap">TRAXUS // AGENT: VULCAN <span class="b b-COMMUNITY"><span>COMMUNITY</span></span></span></a><a href="/factions/mida.html"><picture><source type="image/avif" srcset="/assets/img/factions-ref-wiki-agent-mida-317.avif 317w" sizes="240px"><source type="image/webp" srcset="/assets/img/factions-ref-wiki-agent-mida-317.webp 317w" sizes="240px"><img src="/assets/img/factions-ref-wiki-agent-mida-317.webp" width="317" height="1012" alt="MIDA agent _Gantry: a face scrawled with white marker over cobalt and orange graffiti, with pale green eyes, beside a vertical MIDA tab." loading="lazy" decoding="async"></picture><span class="cap">MIDA // AGENT: _GANTRY <span class="b b-OFFICIAL"><span>OFFICIAL</span></span></span></a><a href="/factions/arachne.html"><picture><source type="image/avif" srcset="/assets/img/factions-ref-wiki-agent-arachne-317.avif 317w" sizes="240px"><source type="image/webp" srcset="/assets/img/factions-ref-wiki-agent-arachne-317.webp 317w" sizes="240px"><img src="/assets/img/factions-ref-wiki-agent-arachne-317.webp" width="317" height="1012" alt="Arachne agent CHARTER: a tall red mitre headdress, red glowing eyes and red, black and white engraving, beside a vertical ARACHNE tab." loading="lazy" decoding="async"></picture><span class="cap">ARACHNE // AGENT: CHARTER <span class="b b-COMMUNITY"><span>COMMUNITY</span></span></span></a><a href="/factions/sekiguchi.html"><picture><source type="image/avif" srcset="/assets/img/factions-ref-wiki-agent-sekiguchi-317.avif 317w" sizes="240px"><source type="image/webp" srcset="/assets/img/factions-ref-wiki-agent-sekiguchi-317.webp 317w" sizes="240px"><img src="/assets/img/factions-ref-wiki-agent-sekiguchi-317.webp" width="317" height="1012" alt="Sekiguchi agent NONA: a pearl-white, insect-like porcelain form with a red eye and green-tipped claws, beside a vertical SEKIGUCHI tab." loading="lazy" decoding="async"></picture><span class="cap">SEKGEN // AGENT: NONA <span class="b b-COMMUNITY"><span>COMMUNITY</span></span></span></a></div>
+  <div class="opp"><p class="hl micro">OPPOSING FORCE</p><a href="/factions/uesc.html"><figure class="plate nodes" data-rec="p01" data-rf="PLATE 01" data-pn="01"><div class="frame x2" style="aspect-ratio:16/9"><picture><source type="image/avif" srcset="/assets/img/factions-uesc-speaker-towers-640.avif 640w, /assets/img/factions-uesc-speaker-towers-960.avif 960w, /assets/img/factions-uesc-speaker-towers-1600.avif 1600w, /assets/img/factions-uesc-speaker-towers-2560.avif 2560w" sizes="66vw"><source type="image/webp" srcset="/assets/img/factions-uesc-speaker-towers-640.webp 640w, /assets/img/factions-uesc-speaker-towers-960.webp 960w, /assets/img/factions-uesc-speaker-towers-1600.webp 1600w, /assets/img/factions-uesc-speaker-towers-2560.webp 2560w" sizes="66vw"><img src="/assets/img/factions-uesc-speaker-towers-960.webp" width="3840" height="2160" alt="A huge blue UESC-branded speaker tower and stacked lime crates in a pale, foggy forest." loading="lazy" decoding="async"></picture></div><figcaption><span class="pn">PLATE 01</span><span>OPPOSING FORCE</span><span></span><span>IMG: Bungie (official press kit, press.bungie.com)</span></figcaption></figure><span class="micro">Unified Earth Space Council // OPEN FILE</span></a></div>
+  <a class="exfil" href="/factions/cyberacme.html" data-next="/factions/cyberacme.html" data-prev="/shells/rook.html"><i></i><i></i><i></i><i></i><span class="fill"></span>
+  <span class="et">EXTRACT TO NEXT FILE</span><span class="es"><span>PREV: ROOK</span><span>NEXT: CYBERACME</span></span></a></section>
+</main>
+<footer class="foot"><div class="grid12">
+<div class="disc"><p><strong>Unofficial fan site.</strong> Not affiliated with, endorsed, sponsored, or approved by Bungie, Inc. Bungie, Marathon, and the Marathon logo are trademarks or registered trademarks of Bungie, Inc. in the United States and other countries. Game images, footage, and lore excerpts © Bungie, Inc., used for non-commercial fan purposes. This site does not accept donations or advertising. Rights holders may request removal: see <a href="/about/#removal">About // Removal</a>.</p></div>
+<div class="map"><a href="/">Briefing</a><a href="/story/">Story</a><a href="/zones/">Zones</a><a href="/shells/">Shells</a><a href="/factions/">Factions</a><a href="/ship/">Ship</a><a href="/codex/">Codex</a><a href="/about/">Sources</a><a href="https://www.marathonthegame.com/" rel="noopener">marathonthegame.com ↗</a></div>
+<div class="ep"><blockquote class="quote">“Accuracy is not guaranteed.”</blockquote><p class="src">SRC: BUNGIE / MARATHONTHEGAME.COM</p><span class="b b-OFFICIAL"><span>OFFICIAL</span></span></div>
+<div class="keys"><span><b class="kb">/</b>SEARCH</span><span><b class="kb">←</b><b class="kb">→</b>PREVIOUS / NEXT FILE</span><span><b class="kb">D</b>DECRYPT</span><span><b class="kb">M</b>SOUND</span><span><b class="kb">ESC</b>SKIP</span></div>
+</div></footer>
+<div class="handshake" aria-hidden="true"></div><div class="veil-page" aria-hidden="true"></div>
+</body></html>
